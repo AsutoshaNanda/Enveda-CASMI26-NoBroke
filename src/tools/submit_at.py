@@ -9,7 +9,7 @@ What it does:
   3. Retries: every 20 s for 15 min, every 5 min until 2 h, every 30 min until 24 h.
   4. Stops when every job is in the list.
 
-Main account only: KAGGLE_API_TOKEN is removed, so ~/.kaggle (itsasup) is used.
+KAGGLE_API_TOKEN is removed, so ~/.kaggle is used.
 
   nohup caffeinate -i -s /opt/anaconda3/bin/python -I src/tools/submit_at.py --at 2026-12-10T00:01:00 \
       --job itsasup/casmi-p531-iso05 1 "MSG1" --job itsasup/casmi-p531-iso15 1 "MSG2" > logs/submit-at.log 2>&1 &

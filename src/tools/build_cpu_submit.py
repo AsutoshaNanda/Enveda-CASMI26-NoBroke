@@ -1,6 +1,6 @@
 """Build a CPU-only copy of the champion submission notebook (4 Dec 2026).
 
-Why: the main account's weekly GPU quota is full, so a GPU notebook cannot be pushed. CPU sessions have no weekly
+Why: the weekly GPU quota is full, so a GPU notebook cannot be pushed. CPU sessions have no weekly
 quota. The first CPU try (itsasup/casmi-q12b-cpu-submit v1) stopped in pinned pipeline cell 28 on `nvidia-smi`.
 
 Patches (exact-string replacements; each must match exactly once):

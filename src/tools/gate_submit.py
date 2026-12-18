@@ -1,4 +1,4 @@
-"""Wait for a pushed Kaggle commit run, check its log, then submit it once (12 Dec 2026). Main account only.
+"""Wait for a pushed Kaggle commit run, check its log, then submit it once (12 Dec 2026).
 
   nohup caffeinate -i -s python -I src/tools/gate_submit.py --ref itsasup/X --ver 1 --msg "MSG" \
       --need "text 1" --need "text 2" --until 2026-12-12T23:50:00 > logs/watch-X.log 2>&1 &

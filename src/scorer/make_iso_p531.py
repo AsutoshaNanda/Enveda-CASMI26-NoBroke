@@ -10,7 +10,7 @@ Changes in the copy (nothing else):
   2. The fusion cell (stored as zlib + base64): in step 6, when our score dict for the molecule is not empty, it is
      added as a 7th z-term with weight ISO_LAM (the 6 public weights stay; their sum is 1.00). Rank 1 stays locked,
      as in the public cell. The audit gets n_iso_fused.
-  3. kernel-metadata.json: new id (main account, private), plus the dataset itsasup/casmi26-isomer-scorer-v2.
+  3. kernel-metadata.json: new id (private), plus the dataset itsasup/casmi26-isomer-scorer-v2.
 """
 import argparse, base64, json, os, re, zlib, sys
 
