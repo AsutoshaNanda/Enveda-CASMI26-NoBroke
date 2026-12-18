@@ -16,7 +16,13 @@ Read [`final.md`](final.md) first. It explains the whole project in plain Englis
 | `logs/` | Practice test reports and training logs |
 | `submissions/` | Our 0.513 solution with its practice proof |
 
-Some guides and logs name files that are not in this public version.
+**To learn from this project**, read these 3 files after `final.md`:
+
+- [`logs/lessons.md`](logs/lessons.md): what went wrong, and what we changed each time.
+- [`logs/experiments.csv`](logs/experiments.csv): the experiments with their scores and decisions.
+- [`guides/21-research-ideas-2026-12-10.md`](guides/21-research-ideas-2026-12-10.md): the research papers and ideas of the last week, with the results.
+
+Some guides and logs name files that are not in this public version. In some scripts, replace `<kaggle-user>` with your Kaggle name.
 
 ## Model weights (release `weights-v1`)
 
