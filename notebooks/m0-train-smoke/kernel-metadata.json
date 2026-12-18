@@ -1,0 +1,21 @@
+{
+ "id": "itsasup/m0-train-smoke",
+ "title": "m0-train-smoke",
+ "code_file": "m0-train-smoke.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "itsasup/casmi-glacier-tims",
+  "ahmedberatozer/casmi26-glacier"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "itsasup/m0-magma-smoke"
+ ],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

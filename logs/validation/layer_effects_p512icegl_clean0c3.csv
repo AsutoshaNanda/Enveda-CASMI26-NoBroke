@@ -1,0 +1,15 @@
+layer,inputs,gain_weighted,gain_boards,p_positive,up,down,level_after
+"stages 5 and 6 (DocPrior, mass prior, dedup; base pipeline)","casmi26-pubchem-popularity-prior, v4g bundle",0.0005,0.0006,0.637,1,0,0.0066
+n1c,-,0.0,0.0,0.0,0,0,0.0066
+n1c_dl1,-,0.0009,0.0011,0.637,1,0,0.0075
+dualsync,-,0.0,0.0,0.0,0,0,0.0075
+apex_extlib,casmi26-extlib-gnps-full,0.0,0.0,0.0,0,0,0.0075
+p5tail,casmi26-pubchem-popularity-prior (+ Engine 1),0.0089,0.0092,0.994,5,0,0.0164
+fr325,casmi26-fr3to25-clean,-0.0005,-0.0004,0.0,0,1,0.0159
+aprior,-,0.0,0.0,0.0,0,0,0.0159
+uniq,-,0.0,0.0,0.0,0,0,0.0159
+npx,-,-0.0005,-0.0004,0.0,0,1,0.0154
+npf,-,0.0,0.0,0.0,0,0,0.0154
+e180x,-,0.0122,0.012,0.998,6,0,0.0276
+VT,"casmi26-vt0, casmi26-vtlp, casmi26-vtpid (p512), casmi26-scorer-v2",0.0,0.0,0.0,0,0,0.0276
+icegl2,"casmi26-glacier, casmi26-iceberg",0.0,0.0,0.0,0,0,0.0276

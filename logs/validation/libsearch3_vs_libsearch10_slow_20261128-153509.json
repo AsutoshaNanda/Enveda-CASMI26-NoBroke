@@ -1,0 +1,86 @@
+{
+ "method": "libsearch3",
+ "base": "libsearch10",
+ "tier": "slow",
+ "suites": [
+  {
+   "suite": "slow0",
+   "molecules": 400,
+   "private_mean": 0.2554740259740259,
+   "private_sd": 0.027273879027566686,
+   "private_min": 0.21848484848484848,
+   "private_max": 0.3084848484848485,
+   "public_mean": 0.22863809523809522,
+   "public_sd": 0.03386589391609743,
+   "class1": 0.8803366174055829,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "slow1",
+   "molecules": 400,
+   "private_mean": 0.23354632034632034,
+   "private_sd": 0.01977026024731024,
+   "private_min": 0.20225108225108226,
+   "private_max": 0.279948051948052,
+   "public_mean": 0.2508876190476191,
+   "public_sd": 0.03280111799083775,
+   "class1": 0.8308779761904762,
+   "class2": 0.0,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.2524052747252747,
+  "more_class1_45_25_30": 0.4056513343799058,
+  "more_class3_15_20_65": 0.1352171114599686,
+  "equal_33_33_33": 0.30048246991104127
+ },
+ "compare": [
+  {
+   "suite": "slow0",
+   "private_gain": -0.0030333333333333367,
+   "wins": 0,
+   "losses": 16,
+   "public_gain": -0.003759999999999994,
+   "public_min": -0.01786666666666667,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 2
+  },
+  {
+   "suite": "slow1",
+   "private_gain": 0.00017727272727273286,
+   "wins": 7,
+   "losses": 0,
+   "public_gain": 0.00023999999999999716,
+   "public_min": 0.0,
+   "public_max": 0.0006000000000000172,
+   "molecules_up": 1,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0014 is not above 0",
+   "P(gain > 0) is 9% by structure resampling (needs 90%)"
+  ],
+  "warnings": [
+   "wins on only 18% of private boards (warning below 60%)"
+  ],
+  "private_gain_mean": -0.0014280303030303019,
+  "board_win_share": 0.175,
+  "boards": 40,
+  "bootstrap": {
+   "gain": -0.0014504728612728037,
+   "ci90": [
+    -0.0037633379244880554,
+    9.388518905885487e-05
+   ],
+   "p_positive": 0.0915,
+   "noise_sd": 0.001226922405039192,
+   "structures": 600
+  }
+ }
+}

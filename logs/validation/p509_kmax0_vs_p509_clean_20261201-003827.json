@@ -1,0 +1,63 @@
+{
+ "method": "p509_kmax0",
+ "base": "p509",
+ "tier": "clean",
+ "suites": [
+  {
+   "suite": "clean0",
+   "molecules": 233,
+   "private_mean": 0.46467757328826853,
+   "private_sd": 0.018970396751073468,
+   "private_min": 0.4270076857189157,
+   "private_max": 0.49777129584616214,
+   "public_mean": 0.4555301196842373,
+   "public_sd": 0.03691121397879999,
+   "class1": NaN,
+   "class2": 0.46134437387908733,
+   "class3": NaN
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": NaN,
+  "more_class1_45_25_30": NaN,
+  "more_class3_15_20_65": NaN,
+  "equal_33_33_33": NaN
+ },
+ "compare": [
+  {
+   "suite": "clean0",
+   "private_gain": 0.0011688311688311526,
+   "wins": 16,
+   "losses": 0,
+   "public_gain": 0.0022130952380952336,
+   "public_min": 0.0,
+   "public_max": 0.009999999999999953,
+   "molecules_up": 2,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "verdict": "NO VERDICT",
+  "reasons": [
+   "the change targets class 3, and this test has no class 3 molecule",
+   "P(gain > 0) is 87% by structure resampling (needs 90%)"
+  ],
+  "warnings": [
+   "class 1, 3 is not in this test; the result says nothing about it"
+  ],
+  "private_gain_mean": 0.0011688311688311526,
+  "board_win_share": 0.8,
+  "boards": 20,
+  "bootstrap": {
+   "gain": 0.0018265890047005932,
+   "ci90": [
+    0.0,
+    0.005403126916002452
+   ],
+   "p_positive": 0.8735,
+   "noise_sd": 0.0017927551582181524,
+   "structures": 233
+  }
+ }
+}

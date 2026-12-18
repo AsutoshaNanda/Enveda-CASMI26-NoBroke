@@ -1,0 +1,317 @@
+{
+ "method": "libsearch3",
+ "base": "libsearch10",
+ "tier": "full",
+ "suites": [
+  {
+   "suite": "draw0",
+   "molecules": 1248,
+   "private_mean": 0.17726060606060606,
+   "private_sd": 0.015345311600420334,
+   "private_min": 0.14545454545454545,
+   "private_max": 0.1995151515151515,
+   "public_mean": 0.20184888888888888,
+   "public_sd": 0.027738818620834094,
+   "class1": 0.8029265873015873,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw1",
+   "molecules": 1250,
+   "private_mean": 0.17666969696969698,
+   "private_sd": 0.021468094191005885,
+   "private_min": 0.11272727272727273,
+   "private_max": 0.20909090909090908,
+   "public_mean": 0.19688999999999998,
+   "public_sd": 0.03777703764324851,
+   "class1": 0.800534188034188,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw2",
+   "molecules": 1250,
+   "private_mean": 0.18098611111111107,
+   "private_sd": 0.01721510739607127,
+   "private_min": 0.1553030303030303,
+   "private_max": 0.22515151515151513,
+   "public_mean": 0.18574944444444444,
+   "public_sd": 0.03155896025512668,
+   "class1": 0.7686090982286635,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw3",
+   "molecules": 1249,
+   "private_mean": 0.1776724404888041,
+   "private_sd": 0.02182331485749354,
+   "private_min": 0.13345454545454546,
+   "private_max": 0.21721616161616164,
+   "public_mean": 0.18314367987567987,
+   "public_sd": 0.03046601358637604,
+   "class1": 0.7749537654881167,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw4",
+   "molecules": 1249,
+   "private_mean": 0.17379966962861698,
+   "private_sd": 0.012364054001066535,
+   "private_min": 0.13965367965367964,
+   "private_max": 0.18954203691045796,
+   "public_mean": 0.17984899171004437,
+   "public_sd": 0.032758340891616104,
+   "class1": 0.7747492239842301,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_noise",
+   "molecules": 1248,
+   "private_mean": 0.17847272727272728,
+   "private_sd": 0.014889722597424064,
+   "private_min": 0.14787878787878786,
+   "private_max": 0.20131313131313128,
+   "public_mean": 0.20264888888888888,
+   "public_sd": 0.02809995858563888,
+   "class1": 0.8088789682539683,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_dropout",
+   "molecules": 1248,
+   "private_mean": 0.17633636363636362,
+   "private_sd": 0.01484068375615492,
+   "private_min": 0.14606060606060606,
+   "private_max": 0.19951515151515148,
+   "public_mean": 0.19929333333333335,
+   "public_sd": 0.027150629428478686,
+   "class1": 0.7982142857142858,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_shift",
+   "molecules": 1248,
+   "private_mean": 0.17753333333333332,
+   "private_sd": 0.014350259923985373,
+   "private_min": 0.1509090909090909,
+   "private_max": 0.19981818181818184,
+   "public_mean": 0.20274666666666663,
+   "public_sd": 0.027593486815186717,
+   "class1": 0.7944940476190476,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_single",
+   "molecules": 1248,
+   "private_mean": 0.17117272727272725,
+   "private_sd": 0.016142236998606597,
+   "private_min": 0.14088578088578085,
+   "private_max": 0.19648484848484848,
+   "public_mean": 0.19497641025641024,
+   "public_sd": 0.02664396139164368,
+   "class1": 0.7829784798534798,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_neg",
+   "molecules": 378,
+   "private_mean": 0.16718741041248497,
+   "private_sd": 0.02873249400894563,
+   "private_min": 0.10416666666666667,
+   "private_max": 0.2110576923076923,
+   "public_mean": 0.18057704336162966,
+   "public_sd": 0.049824887774514465,
+   "class1": 0.7,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_absent2",
+   "molecules": 1248,
+   "private_mean": 0.0,
+   "private_sd": 0.0,
+   "private_min": 0.0,
+   "private_max": 0.0,
+   "public_mean": 0.0,
+   "public_sd": 0.0,
+   "class1": NaN,
+   "class2": 0.0,
+   "class3": NaN
+  },
+  {
+   "suite": "edge_absent3",
+   "molecules": 1248,
+   "private_mean": 0.0,
+   "private_sd": 0.0,
+   "private_min": 0.0,
+   "private_max": 0.0,
+   "public_mean": 0.0,
+   "public_sd": 0.0,
+   "class1": NaN,
+   "class2": NaN,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.22990264349811518,
+  "more_class1_45_25_30": 0.3694863913362566,
+  "more_class3_15_20_65": 0.12316213044541885,
+  "equal_33_33_33": 0.2736936232120418
+ },
+ "compare": [
+  {
+   "suite": "draw0",
+   "private_gain": -0.002295374800637959,
+   "wins": 5,
+   "losses": 13,
+   "public_gain": -0.0021532163742690054,
+   "public_min": -0.020000000000000018,
+   "public_max": 0.007200000000000012,
+   "molecules_up": 6,
+   "molecules_down": 5
+  },
+  {
+   "suite": "draw1",
+   "private_gain": -0.0003026156299840557,
+   "wins": 8,
+   "losses": 12,
+   "public_gain": -0.0004974385964912314,
+   "public_min": -0.016000000000000014,
+   "public_max": 0.010000000000000009,
+   "molecules_up": 6,
+   "molecules_down": 5
+  },
+  {
+   "suite": "draw2",
+   "private_gain": -0.008214393939393941,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.010361666666666672,
+   "public_min": -0.027600000000000013,
+   "public_max": 0.004399999999999987,
+   "molecules_up": 6,
+   "molecules_down": 8
+  },
+  {
+   "suite": "draw3",
+   "private_gain": -0.00636065764301059,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.008901356029591318,
+   "public_min": -0.020000000000000018,
+   "public_max": 0.001751633986928125,
+   "molecules_up": 7,
+   "molecules_down": 6
+  },
+  {
+   "suite": "draw4",
+   "private_gain": -0.00625924115756651,
+   "wins": 1,
+   "losses": 19,
+   "public_gain": -0.00922466796361533,
+   "public_min": -0.022912280701754384,
+   "public_max": 0.006317948717948718,
+   "molecules_up": 4,
+   "molecules_down": 8
+  },
+  {
+   "suite": "edge_noise",
+   "private_gain": -0.002293040293040292,
+   "wins": 5,
+   "losses": 13,
+   "public_gain": -0.002122100122100119,
+   "public_min": -0.020000000000000018,
+   "public_max": 0.007384615384615406,
+   "molecules_up": 6,
+   "molecules_down": 5
+  },
+  {
+   "suite": "edge_dropout",
+   "private_gain": -0.002894127028801953,
+   "wins": 6,
+   "losses": 14,
+   "public_gain": -0.0026930856553147612,
+   "public_min": -0.019999999999999962,
+   "public_max": 0.007529411764705896,
+   "molecules_up": 5,
+   "molecules_down": 4
+  },
+  {
+   "suite": "edge_shift",
+   "private_gain": -0.006172727272727274,
+   "wins": 1,
+   "losses": 19,
+   "public_gain": -0.006233333333333331,
+   "public_min": -0.02266666666666667,
+   "public_max": 0.005333333333333357,
+   "molecules_up": 4,
+   "molecules_down": 10
+  },
+  {
+   "suite": "edge_single",
+   "private_gain": -0.0020939393939393897,
+   "wins": 8,
+   "losses": 12,
+   "public_gain": 0.00014085470085470618,
+   "public_min": -0.023384615384615393,
+   "public_max": 0.009777777777777774,
+   "molecules_up": 7,
+   "molecules_down": 6
+  },
+  {
+   "suite": "edge_neg",
+   "private_gain": -0.0035546120945230283,
+   "wins": 5,
+   "losses": 14,
+   "public_gain": -0.0029837562661366827,
+   "public_min": -0.02898550724637683,
+   "public_max": 0.010204081632653073,
+   "molecules_up": 2,
+   "molecules_down": 2
+  },
+  {
+   "suite": "edge_absent2",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  },
+  {
+   "suite": "edge_absent3",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0047 is not above 0",
+   "wins on 14% of private boards (needs 75%)",
+   "class 1 loses -0.0220"
+  ],
+  "warnings": [
+   "slice 'class 1 (library match possible)' (627 molecules) loses -0.0220"
+  ],
+  "private_gain_mean": -0.004686456634118611,
+  "board_win_share": 0.14,
+  "boards": 100
+ }
+}

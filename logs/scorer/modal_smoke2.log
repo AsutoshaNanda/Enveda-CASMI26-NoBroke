@@ -1,0 +1,33 @@
+2026-12-06T11:46:12Z start smoke2 (fp32 best.pt)
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/theehidddenone/main/ap-VD3Me8C9WNdfWc5r2iD16H
+✓ Created objects.
+├── 🔨 Created mount 
+│   ~/Study/Comps/Enveda/Enveda/src/scorer/modal_app.py
+├── 🔨 Created mount ~/Study/Comps/Enveda/Enveda/src/scorer
+├── 🔨 Created function train_job.
+└── 🔨 Created function fpnet_job.
+╭─ Modal Warning ──────────────────────────────────────────────────────────────╮
+│ Version 1.1.3 of `modal` is deprecated. Starting January 01, 2027, it can no │
+│ longer be used to start new apps, such as with `modal run` or `modal serve`, │
+│ and on January 31, 2027 it will be retired. Please upgrade to the latest     │
+│ version using `uv pip install --upgrade modal`.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+11:46:32 spectra 2448403 structures 710706 device cuda
+11:46:32 val groups 3916
+11:46:33 test groups 3894
+11:46:33 train spectra 2409498 with >= 1 isomer negative 2214355 median negatives 35.0
+11:46:38 trainable params 38077441 dreams trainable 26225664
+11:46:55 EVAL {"step": 50, "hours": 0.005, "val_c25": {"n": 3916, "top1": 0.2849846782431052, "mrr": 0.47396171901946366, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.1976506639427988, "mrr": 0.3515865481910553, "mean_cands": 72.83120531154239}}
+11:47:03 step 100 loss 3.7168 scale 10.08 0.250s/step
+11:47:11 EVAL {"step": 100, "hours": 0.009, "val_c25": {"n": 3916, "top1": 0.3429519918283963, "mrr": 0.5305544296110563, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.24310520939734423, "mrr": 0.40281348286748014, "mean_cands": 72.83120531154239}}
+/root/scorer/train.py:300: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(a.out, 'best.pt'), map_location=dev)
+11:47:30 FINAL {"val_c25": {"n": 3916, "top1": 0.3429519918283963, "mrr": 0.5305544296110563, "mean_cands": 19.510214504596526}, "val_call": {"n": 3916, "top1": 0.24310520939734423, "mrr": 0.40281348286748014, "mean_cands": 72.83120531154239}, "test_c25": {"n": 3894, "top1": 0.3474576271186441, "mrr": 0.5341812759636214, "mean_cands": 19.56805341551104}, "test_call": {"n": 3894, "top1": 0.23959938366718028, "mrr": 0.4038612770111088, "mean_cands": 73.57139188495121}}
+exit code 0
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/theehidddenone/main/ap-VD3Me8C9WNdfWc5r2iD16H

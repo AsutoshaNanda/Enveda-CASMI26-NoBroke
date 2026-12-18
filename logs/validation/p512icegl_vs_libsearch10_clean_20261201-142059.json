@@ -1,0 +1,60 @@
+{
+ "method": "p512icegl",
+ "base": "libsearch10",
+ "tier": "clean",
+ "suites": [
+  {
+   "suite": "clean0",
+   "molecules": 233,
+   "private_mean": 0.4752994004213254,
+   "private_sd": 0.01867566505817089,
+   "private_min": 0.4447684870091287,
+   "private_max": 0.5079934640522876,
+   "public_mean": 0.4650245929887106,
+   "public_sd": 0.03525222705961865,
+   "class1": NaN,
+   "class2": 0.4722655104440007,
+   "class3": NaN
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": NaN,
+  "more_class1_45_25_30": NaN,
+  "more_class3_15_20_65": NaN,
+  "equal_33_33_33": NaN
+ },
+ "compare": [
+  {
+   "suite": "clean0",
+   "private_gain": 0.4752994004213254,
+   "wins": 20,
+   "losses": 0,
+   "public_gain": 0.4650245929887106,
+   "public_min": 0.37071907308377894,
+   "public_max": 0.517719073083779,
+   "molecules_up": 145,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": true,
+  "verdict": "ACCEPT",
+  "reasons": [],
+  "warnings": [
+   "class 1, 3 is not in this test; the result says nothing about it"
+  ],
+  "private_gain_mean": 0.4752994004213254,
+  "board_win_share": 1.0,
+  "boards": 20,
+  "bootstrap": {
+   "gain": 0.4722655104440009,
+   "ci90": [
+    0.4225832198531644,
+    0.5191094866871186
+   ],
+   "p_positive": 1.0,
+   "noise_sd": 0.029785408193245728,
+   "structures": 233
+  }
+ }
+}

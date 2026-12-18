@@ -1,0 +1,65 @@
+{
+ "method": "p509",
+ "base": "p505",
+ "tier": "slow",
+ "suites": [
+  {
+   "suite": "slow0",
+   "molecules": 62,
+   "private_mean": 0.8945755150705873,
+   "private_sd": 0.03183547974470879,
+   "private_min": 0.8382938978829388,
+   "private_max": 0.9451733833177133,
+   "public_mean": 0.896935906069303,
+   "public_sd": 0.0492363263715002,
+   "class1": 0.8885798983625071,
+   "class2": 0.9166666666666666,
+   "class3": 0.8052631578947368
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.8508725469800984,
+  "more_class1_45_25_30": 0.8706065682982158,
+  "more_class3_15_20_65": 0.8400413707192883,
+  "equal_33_33_33": 0.8701699076413035
+ },
+ "compare": [
+  {
+   "suite": "slow0",
+   "private_gain": -0.021056060834664714,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.013374859122356858,
+   "public_min": -0.04869626497533486,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 4
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0211 is not above 0",
+   "P(gain > 0) is 0% by structure resampling (needs 90%)",
+   "class 1 loses -0.0258"
+  ],
+  "warnings": [
+   "wins on only 0% of private boards (warning below 60%)",
+   "slice 'class 1 (library match possible)' (46 molecules) loses -0.0257",
+   "slice 'mass 250 to 500 Da' (33 molecules) loses -0.0297"
+  ],
+  "private_gain_mean": -0.021056060834664714,
+  "board_win_share": 0.0,
+  "boards": 20,
+  "bootstrap": {
+   "gain": -0.019162060605104787,
+   "ci90": [
+    -0.0471437686636922,
+    -0.0010423013956073483
+   ],
+   "p_positive": 0.0,
+   "noise_sd": 0.014522065361162224,
+   "structures": 62
+  }
+ }
+}

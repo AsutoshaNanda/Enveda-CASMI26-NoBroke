@@ -1,0 +1,329 @@
+{
+ "method": "libsearch3",
+ "base": "libsearch10",
+ "tier": "full",
+ "suites": [
+  {
+   "suite": "draw0",
+   "molecules": 1169,
+   "private_mean": 0.25067878787878783,
+   "private_sd": 0.029706273692380537,
+   "private_min": 0.2012121212121212,
+   "private_max": 0.30484848484848487,
+   "public_mean": 0.2413961904761905,
+   "public_sd": 0.033118368563638256,
+   "class1": 0.7676730486008836,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw1",
+   "molecules": 1170,
+   "private_mean": 0.24347461629279804,
+   "private_sd": 0.03623263977610768,
+   "private_min": 0.18427705627705626,
+   "private_max": 0.32112554112554115,
+   "public_mean": 0.23621575757575758,
+   "public_sd": 0.03064049154081416,
+   "class1": 0.726284927194018,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw2",
+   "molecules": 1170,
+   "private_mean": 0.24546103896103894,
+   "private_sd": 0.02501090604136962,
+   "private_min": 0.21051948051948052,
+   "private_max": 0.3074025974025974,
+   "public_mean": 0.24032761904761907,
+   "public_sd": 0.0340922195776718,
+   "class1": 0.7573550212164074,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw3",
+   "molecules": 1170,
+   "private_mean": 0.2238917748917749,
+   "private_sd": 0.02903251301001981,
+   "private_min": 0.17567099567099567,
+   "private_max": 0.2881818181818182,
+   "public_mean": 0.21526666666666663,
+   "public_sd": 0.03744525829021683,
+   "class1": 0.7283121169259783,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "draw4",
+   "molecules": 1170,
+   "private_mean": 0.24377575757575753,
+   "private_sd": 0.024130612163415582,
+   "private_min": 0.19636363636363635,
+   "private_max": 0.29387878787878785,
+   "public_mean": 0.24569333333333332,
+   "public_sd": 0.04136705132919816,
+   "class1": 0.7225274725274725,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_noise",
+   "molecules": 1169,
+   "private_mean": 0.2546413547237077,
+   "private_sd": 0.0300532408851212,
+   "private_min": 0.20606060606060608,
+   "private_max": 0.30727272727272725,
+   "public_mean": 0.2448628571428572,
+   "public_sd": 0.03413973942973716,
+   "class1": 0.7847743220999741,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_dropout",
+   "molecules": 1169,
+   "private_mean": 0.2503151515151515,
+   "private_sd": 0.029698647499114324,
+   "private_min": 0.2012121212121212,
+   "private_max": 0.30424242424242426,
+   "public_mean": 0.2413961904761905,
+   "public_sd": 0.0332772099526353,
+   "class1": 0.7676730486008836,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_shift",
+   "molecules": 1169,
+   "private_mean": 0.24498495052184888,
+   "private_sd": 0.02682681416794948,
+   "private_min": 0.19966717774204407,
+   "private_max": 0.29212121212121217,
+   "public_mean": 0.23364081252081254,
+   "public_sd": 0.03329650756324064,
+   "class1": 0.7505448059116949,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_single",
+   "molecules": 1169,
+   "private_mean": 0.22355194805194803,
+   "private_sd": 0.0229349148244069,
+   "private_min": 0.18818181818181817,
+   "private_max": 0.26545454545454544,
+   "public_mean": 0.2160476190476191,
+   "public_sd": 0.03670225789477443,
+   "class1": 0.6704712812960236,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_neg",
+   "molecules": 350,
+   "private_mean": 0.2246434975806248,
+   "private_sd": 0.038928827406325146,
+   "private_min": 0.14166666666666666,
+   "private_max": 0.2857142857142857,
+   "public_mean": 0.24234960323324603,
+   "public_sd": 0.055720151863027846,
+   "class1": 0.6386904761904763,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_absent2",
+   "molecules": 1169,
+   "private_mean": 0.0,
+   "private_sd": 0.0,
+   "private_min": 0.0,
+   "private_max": 0.0,
+   "public_mean": 0.0,
+   "public_sd": 0.0,
+   "class1": NaN,
+   "class2": 0.0,
+   "class3": NaN
+  },
+  {
+   "suite": "edge_absent3",
+   "molecules": 1169,
+   "private_mean": 0.0,
+   "private_sd": 0.0,
+   "private_min": 0.0,
+   "private_max": 0.0,
+   "public_mean": 0.0,
+   "public_sd": 0.0,
+   "class1": NaN,
+   "class2": NaN,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.21033260701646042,
+  "more_class1_45_25_30": 0.3380345469907401,
+  "more_class3_15_20_65": 0.11267818233024669,
+  "equal_33_33_33": 0.25039596073388143
+ },
+ "compare": [
+  {
+   "suite": "draw0",
+   "private_gain": -0.0010268398268398217,
+   "wins": 6,
+   "losses": 11,
+   "public_gain": 3.8095238095253726e-06,
+   "public_min": -0.008933333333333349,
+   "public_max": 0.0040000000000000036,
+   "molecules_up": 5,
+   "molecules_down": 3
+  },
+  {
+   "suite": "draw1",
+   "private_gain": -0.0008747366715281133,
+   "wins": 7,
+   "losses": 6,
+   "public_gain": -0.0015577718360071323,
+   "public_min": -0.009333333333333305,
+   "public_max": 0.0040000000000000036,
+   "molecules_up": 4,
+   "molecules_down": 3
+  },
+  {
+   "suite": "draw2",
+   "private_gain": -0.006309090909090906,
+   "wins": 2,
+   "losses": 15,
+   "public_gain": -0.005459999999999988,
+   "public_min": -0.015600000000000003,
+   "public_max": 0.0,
+   "molecules_up": 3,
+   "molecules_down": 5
+  },
+  {
+   "suite": "draw3",
+   "private_gain": -0.018014141414141406,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.022071111111111118,
+   "public_min": -0.04799999999999999,
+   "public_max": 0.0,
+   "molecules_up": 1,
+   "molecules_down": 9
+  },
+  {
+   "suite": "draw4",
+   "private_gain": -0.0049535353535353575,
+   "wins": 3,
+   "losses": 16,
+   "public_gain": -0.006728888888888886,
+   "public_min": -0.029333333333333295,
+   "public_max": 0.014000000000000012,
+   "molecules_up": 4,
+   "molecules_down": 6
+  },
+  {
+   "suite": "edge_noise",
+   "private_gain": -0.0015144894321364928,
+   "wins": 5,
+   "losses": 14,
+   "public_gain": -0.0004247619047618986,
+   "public_min": -0.008933333333333349,
+   "public_max": 0.0040000000000000036,
+   "molecules_up": 4,
+   "molecules_down": 3
+  },
+  {
+   "suite": "edge_dropout",
+   "private_gain": -0.00320432900432899,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.0016914285714285798,
+   "public_min": -0.011600000000000027,
+   "public_max": 0.0017333333333333367,
+   "molecules_up": 3,
+   "molecules_down": 4
+  },
+  {
+   "suite": "edge_shift",
+   "private_gain": -0.007792105755207349,
+   "wins": 1,
+   "losses": 19,
+   "public_gain": -0.00879680652680653,
+   "public_min": -0.03938461538461538,
+   "public_max": 0.0044606060606060816,
+   "molecules_up": 5,
+   "molecules_down": 7
+  },
+  {
+   "suite": "edge_single",
+   "private_gain": -0.020046320346320343,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.020479999999999998,
+   "public_min": -0.038533333333333364,
+   "public_max": -0.0020000000000000018,
+   "molecules_up": 6,
+   "molecules_down": 9
+  },
+  {
+   "suite": "edge_neg",
+   "private_gain": 0.0015744183687932596,
+   "wins": 17,
+   "losses": 0,
+   "public_gain": 0.0016049063543131209,
+   "public_min": 0.0,
+   "public_max": 0.00877192982456143,
+   "molecules_up": 3,
+   "molecules_down": 0
+  },
+  {
+   "suite": "edge_absent2",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  },
+  {
+   "suite": "edge_absent3",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0062 is not above 0",
+   "P(gain > 0) is 0% by structure resampling (needs 90%)",
+   "class 1 loses -0.0236",
+   "edge suite edge_single loses -0.0200"
+  ],
+  "warnings": [
+   "wins on only 18% of private boards (warning below 60%)",
+   "slice 'class 1 (library match possible)' (500 molecules) loses -0.0236"
+  ],
+  "private_gain_mean": -0.006235668835027123,
+  "board_win_share": 0.18,
+  "boards": 100,
+  "bootstrap": {
+   "gain": -0.006633481720413219,
+   "ci90": [
+    -0.01311304813486218,
+    -0.0015450445033585935
+   ],
+   "p_positive": 0.0045,
+   "noise_sd": 0.0035431288836026533,
+   "structures": 1170
+  }
+ }
+}

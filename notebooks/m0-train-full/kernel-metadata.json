@@ -1,0 +1,25 @@
+{
+ "id": "itsasup/m0-train-full",
+ "title": "m0-train-full",
+ "code_file": "m0-train-full.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "itsasup/casmi-glacier-tims",
+  "ahmedberatozer/casmi26-glacier"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "itsasup/m0-magma-s0-of5",
+  "itsasup/m0-magma-s1-of5",
+  "itsasup/m0-magma-s2-of5",
+  "itsasup/m0-magma-s3-of5",
+  "itsasup/m0-magma-s4-of5"
+ ],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

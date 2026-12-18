@@ -1,0 +1,254 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workflow: Enveda CASMI 2026</title><style>
+:root{color-scheme:light;--page:#f9f9f7;--surface:#fcfcfb;--text:#0b0b0b;--text2:#52514e;--muted:#898781;--grid:#e1e0d9;--axis:#c3c2b7;
+--border:rgba(11,11,11,.10);--s1:#2a78d6;--s2:#eb6834;--band:rgba(42,120,214,.10);--code:#f0efec;--warn:#fab219;--link:#1c5cab}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--page:#0d0d0d;--surface:#1a1a19;--text:#fff;--text2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;
+--border:rgba(255,255,255,.10);--s1:#3987e5;--s2:#d95926;--band:rgba(57,135,229,.16);--code:#2c2c2a;--link:#86b6ef}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0d0d0d;--surface:#1a1a19;--text:#fff;--text2:#c3c2b7;--muted:#898781;--grid:#2c2c2a;--axis:#383835;
+--border:rgba(255,255,255,.10);--s1:#3987e5;--s2:#d95926;--band:rgba(57,135,229,.16);--code:#2c2c2a;--link:#86b6ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px}
+h2{font-size:21px;margin:52px 0 10px;padding-top:14px;border-top:1px solid var(--grid)}
+h3{font-size:16px;margin:26px 0 6px}
+p,li{color:var(--text)} p{margin:8px 0} ul,ol{padding-left:22px;margin:8px 0} li{margin:3px 0}
+a{color:var(--link)}
+.lede{color:var(--text2);font-size:17px;margin:0 0 18px}
+.meta{color:var(--muted);font-size:13px}
+code,pre,.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.88em;white-space:nowrap}
+pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13px;line-height:1.45}
+pre code{background:none;padding:0;white-space:pre}
+figure{margin:16px 0 20px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 16px 12px}
+figure svg{display:block;width:100%;height:auto}
+figure svg+svg{margin-top:14px}
+figcaption{color:var(--text2);font-size:13.5px;margin-top:10px;border-top:1px solid var(--grid);padding-top:8px}
+figcaption b{color:var(--text)}
+.tw{overflow-x:auto;margin:12px 0 18px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{color:var(--text2);font-weight:600;font-size:12.5px;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{border-left:3px solid var(--s1);background:var(--surface);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.caution{border-left:3px solid var(--warn);background:var(--surface);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.note b:first-child,.caution b:first-child{display:block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--text2)}
+.toc{columns:2;column-gap:28px;font-size:14.5px;padding-left:20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.tile .v{font-size:24px;font-weight:650;line-height:1.15}
+.tile .l{color:var(--text2);font-size:13px;margin-top:2px}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.t,.tl{fill:var(--text2);font-size:12px}.tv{fill:var(--text2);font-size:12px;font-variant-numeric:tabular-nums}
+.tm{fill:var(--muted);font-size:11px}.tt{fill:var(--text);font-size:12.5px;font-weight:600}.num{font-variant-numeric:tabular-nums}
+svg text.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:10.5px}
+svg text.monol{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:11.5px;fill:var(--text)}
+.stepn{fill:var(--s1);font-size:12.5px;font-weight:700}
+.bar{fill:var(--s1)}.bar2{fill:var(--s2)}.grid{stroke:var(--grid);stroke-width:1}.axis{stroke:var(--axis);stroke-width:1}
+.ref{stroke:var(--text2);stroke-width:1;stroke-dasharray:3 3}.band{fill:var(--band)}
+.whisk{stroke:var(--axis);stroke-width:2}.med{fill:var(--surface);stroke:var(--text);stroke-width:2}
+.stick{stroke:var(--s1);stroke-width:1.4}.hit{fill:transparent}.hov:hover{opacity:.78}
+.box{fill:var(--page);stroke:var(--axis)}.arrow{stroke:var(--text2);stroke-width:1.5}.arrowhead{fill:var(--text2)}
+.rowbox{fill:var(--band);stroke:var(--s1)}
+#tip{position:fixed;pointer-events:none;background:var(--text);color:var(--surface);font-size:12.5px;padding:5px 8px;border-radius:6px;max-width:320px;display:none;z-index:9}
+@media (max-width:600px){.toc{columns:1}h1{font-size:25px}}
+
+.plain{border-left:3px solid var(--s2);background:var(--surface);padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.plain b:first-child{display:block;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--text2)}
+.pl{color:var(--text2);font-size:.93em}
+.yes{color:#1a7f4b;font-weight:650}.no{color:#c0392b;font-weight:650}.maybe{color:#b7791f;font-weight:650}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .yes{color:#4cc38a}:root:not([data-theme="light"]) .no{color:#ff7b6b}:root:not([data-theme="light"]) .maybe{color:#f2c14e}}
+.rng{fill:var(--s1);opacity:.85}.rng2{fill:var(--s2);opacity:.85}
+td.w{white-space:nowrap}
+.note li b:first-child,.caution li b:first-child,.plain li b:first-child{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--text)}
+</style></head><body><main>
+
+<h1>Workflow for Enveda CASMI 2026: from the first step to the final submission</h1>
+<p class="lede">Bottom line: the 6 phases and their gates do not change. Only the calendar changes: you start on 22 November with 22 days left, so you run some phases at the same time.</p>
+<p class="meta">Written on 2026-11-11. Updated on 2026-11-22: new calendar, your progress, new rules and new public results. Final deadline: 2026-12-14 at 23:59 UTC (2026-12-15 at 05:29 IST).
+This page tells you what to do and in which order. The reasons are in the other pages. I did not test the commands on this page against the real data. Each time estimate is a guess.
+The text follows the ASD-STE100 rules.</p>
+
+<div class="tiles"><div class="tile"><div class="v">6</div><div class="l">phases, not changed</div></div><div class="tile"><div class="v">22</div><div class="l">days from 22 Nov to the deadline</div></div><div class="tile"><div class="v">15</div><div class="l">days to the entry and merge deadline</div></div><div class="tile"><div class="v">9 h</div><div class="l">run limit of the notebook</div></div><div class="tile"><div class="v">2</div><div class="l">final selections: select both yourself</div></div><div class="tile"><div class="v">0.500</div><div class="l">best public notebook to copy in phase 1</div></div></div>
+
+<div class="note"><b>What changed on 22 November</b><ul>
+<li><b>Calendar.</b> Day 0 is now 22 November. The phases overlap, because you said that you can do more than one task at a time.</li>
+<li><b>Your progress.</b> Phase 0 is almost complete. Section 4 shows each item.</li>
+<li><b>Folders.</b> The pages are now in <code>guides/</code>. The data is in <code>data/raw/</code>. <a href="../START-HERE.html">START-HERE.html</a> shows the map.</li>
+<li><b>Rules became easier on 22 November.</b> You can load a public model file without a retrain. Its training code and permitted data must be public. Section 7 shows the effect on phase 3.</li>
+<li><b>The public best is now 0.500, not 0.487.</b> Phase 1 copies the 0.500 notebook.</li>
+<li><b>New practical risks.</b> Kaggle queues held some submissions for up to 6 days. Submit early.</li>
+</ul></div>
+
+<ol class="toc">
+<li><a href="#s1">The map of all pages</a></li><li><a href="#s2">The road in one picture</a></li><li><a href="#s3">Decisions to make today</a></li>
+<li><a href="#s4">Phase 0: set up</a></li><li><a href="#s5">Phase 1: baseline</a></li><li><a href="#s6">Phase 2: practice test set</a></li>
+<li><a href="#s7">Phase 3: your own pipeline</a></li><li><a href="#s8">Phase 4: improve</a></li><li><a href="#s9">Phase 5: finish</a></li>
+<li><a href="#s10">The daily loop</a></li><li><a href="#s11">The experiment log</a></li><li><a href="#s12">If you fall behind</a></li>
+<li><a href="#s13">Rules that you must not break</a></li><li><a href="#s14">What I can do for you</a></li>
+</ol>
+
+<h2 id="s1">1. The map of all pages</h2>
+<p>All pages are in the folder <code>guides/</code>, except the start page and the RL page. The folder map is on <a href="../START-HERE.html">START-HERE.html</a>.</p>
+<div class="tw"><table><thead><tr><th class="">Read order</th><th class="">Page</th><th class="">What it gives you</th><th class="">Time to read</th></tr></thead><tbody><tr><td class="">0</td><td class=""><a href="../START-HERE.html">START-HERE.html</a> (project folder)</td><td class="">The folder map, the read order and the changes of 22 November.</td><td class="">5 minutes</td></tr><tr><td class="">1</td><td class=""><a href="data/dataset-guide-simple.html">guides/data/dataset-guide-simple.html</a></td><td class="">The data: each file, each column, and the words of the field in plain language.</td><td class="">40 minutes</td></tr><tr><td class="">2</td><td class=""><a href="data/dataset-eda-simple.html">guides/data/dataset-eda-simple.html</a></td><td class="">Charts of the data.</td><td class="">15 minutes</td></tr><tr><td class="">3</td><td class=""><a href="02-competition-status-and-plan.html">guides/02-competition-status-and-plan.html</a></td><td class="">The leaderboard, how the teams work, the rules, and the plan.</td><td class="">30 minutes</td></tr><tr><td class="">4</td><td class=""><a href="03-new-method-simulate-and-rank.html">guides/03-new-method-simulate-and-rank.html</a></td><td class="">The new research, and the method that I propose to add.</td><td class="">25 minutes</td></tr><tr><td class="">5</td><td class="">This page: guides/01-workflow-start-to-finish.html</td><td class="">The steps, in order, with gates.</td><td class="">20 minutes</td></tr><tr><td class="">Optional</td><td class=""><a href="../../RL/rl-decision-and-guide.html">../RL/rl-decision-and-guide.html</a></td><td class="">Why RL is not the main method. A study guide for RL.</td><td class="">25 minutes</td></tr><tr><td class="">Reference</td><td class=""><a href="data/original/dataset-guide.html">guides/data/original/</a></td><td class="">The first versions of the 2 data guides, in technical language.</td><td class="">Not necessary</td></tr></tbody></table></div>
+
+<h2 id="s2">2. The road in one picture</h2>
+<figure><svg viewBox="0 0 820 92" role="img" aria-label="The six phases"><rect class="box" x="0.5" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="10.0" y="23">1</text><text class="tt" x="24.0" y="23">Set up</text><text class="tm" x="10.0" y="42">Rules, tools,</text><text class="tm" x="10.0" y="57">folders, data.</text><line class="arrow" x1="119.7" y1="46.0" x2="133.7" y2="46.0"/><path class="arrowhead" d="M138.7 46.0 l-7 -4 v8 z"/><rect class="box" x="141.2" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="150.7" y="23">2</text><text class="tt" x="164.7" y="23">Baseline</text><text class="tm" x="150.7" y="42">Run the public</text><text class="tm" x="150.7" y="57">notebook one time.</text><line class="arrow" x1="260.3" y1="46.0" x2="274.3" y2="46.0"/><path class="arrowhead" d="M279.3 46.0 l-7 -4 v8 z"/><rect class="box" x="281.8" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="291.3" y="23">3</text><text class="tt" x="305.3" y="23">Practice set</text><text class="tm" x="291.3" y="42">Build your own</text><text class="tm" x="291.3" y="57">test with answers.</text><line class="arrow" x1="401.0" y1="46.0" x2="415.0" y2="46.0"/><path class="arrowhead" d="M420.0 46.0 l-7 -4 v8 z"/><rect class="box" x="422.5" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="432.0" y="23">4</text><text class="tt" x="446.0" y="23">Own pipeline</text><text class="tm" x="432.0" y="42">Make each file</text><text class="tm" x="432.0" y="57">with your code.</text><line class="arrow" x1="541.7" y1="46.0" x2="555.7" y2="46.0"/><path class="arrowhead" d="M560.7 46.0 l-7 -4 v8 z"/><rect class="box" x="563.2" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="572.7" y="23">5</text><text class="tt" x="586.7" y="23">Improve</text><text class="tm" x="572.7" y="42">New method first,</text><text class="tm" x="572.7" y="57">then other changes.</text><line class="arrow" x1="682.3" y1="46.0" x2="696.3" y2="46.0"/><path class="arrowhead" d="M701.3 46.0 l-7 -4 v8 z"/><rect class="box" x="703.8" y="4.5" width="115.7" height="83" rx="8"/><text class="stepn" x="713.3" y="23">6</text><text class="tt" x="727.3" y="23">Finish</text><text class="tm" x="713.3" y="42">Freeze. Full run.</text><text class="tm" x="713.3" y="57">Select 2 entries.</text></svg><figcaption><b>Figure 1.</b> The six phases. Each phase ends with a gate. A gate is a check that must pass.</figcaption></figure>
+<figure><svg viewBox="0 0 820 258" role="img" aria-label="Calendar by date"><line class="grid" x1="330.0" y1="0" x2="330.0" y2="234"/><text class="tm" x="330.0" y="250" text-anchor="middle">22 Nov</text><line class="grid" x1="362.7" y1="0" x2="362.7" y2="234"/><line class="grid" x1="395.5" y1="0" x2="395.5" y2="234"/><text class="tm" x="395.5" y="250" text-anchor="middle">26 Nov</text><line class="grid" x1="428.2" y1="0" x2="428.2" y2="234"/><line class="grid" x1="460.9" y1="0" x2="460.9" y2="234"/><text class="tm" x="460.9" y="250" text-anchor="middle">30 Nov</text><line class="grid" x1="493.6" y1="0" x2="493.6" y2="234"/><line class="grid" x1="526.4" y1="0" x2="526.4" y2="234"/><text class="tm" x="526.4" y="250" text-anchor="middle">4 Dec</text><line class="grid" x1="559.1" y1="0" x2="559.1" y2="234"/><line class="grid" x1="591.8" y1="0" x2="591.8" y2="234"/><text class="tm" x="591.8" y="250" text-anchor="middle">8 Dec</text><line class="grid" x1="624.5" y1="0" x2="624.5" y2="234"/><line class="grid" x1="657.3" y1="0" x2="657.3" y2="234"/><line class="grid" x1="690.0" y1="0" x2="690.0" y2="234"/><text class="tm" x="690.0" y="250" text-anchor="middle">14 Dec</text><text class="t" x="322" y="21" text-anchor="end">Phase 0. Finish the set up</text><rect class="rng hov" x="330.0" y="8" width="16.4" height="18" rx="3" data-tip="Phase 0. Finish the set up: 22 Nov to 23 Nov"/><text class="tv" x="352.4" y="21">22 Nov to 23 Nov</text><text class="t" x="322" y="49" text-anchor="end">Phase 1. Baseline (Kaggle queue)</text><rect class="rng hov" x="330.0" y="36" width="49.1" height="18" rx="3" data-tip="Phase 1. Baseline (Kaggle queue): 22 Nov to 25 Nov"/><text class="tv" x="385.1" y="49">22 Nov to 25 Nov</text><text class="t" x="322" y="77" text-anchor="end">Phase 2. Practice test set</text><rect class="rng hov" x="330.0" y="64" width="81.8" height="18" rx="3" data-tip="Phase 2. Practice test set: 22 Nov to 27 Nov"/><text class="tv" x="417.8" y="77">22 Nov to 27 Nov</text><text class="t" x="322" y="105" text-anchor="end">Phase 3. Origin list and own files</text><rect class="rng hov" x="362.7" y="92" width="130.9" height="18" rx="3" data-tip="Phase 3. Origin list and own files: 24 Nov to 2 Dec"/><text class="tv" x="499.6" y="105">24 Nov to 2 Dec</text><text class="t" x="322" y="133" text-anchor="end">Phase 4a. New method M1 (quick test)</text><rect class="rng2 hov" x="379.1" y="120" width="49.1" height="18" rx="3" data-tip="Phase 4a. New method M1 (quick test): 25 Nov to 28 Nov"/><text class="tv" x="434.2" y="133">25 Nov to 28 Nov</text><text class="t" x="322" y="161" text-anchor="end">Phase 4b. New method M2 to M4 (if M1 passes)</text><rect class="rng2 hov" x="428.2" y="148" width="130.9" height="18" rx="3" data-tip="Phase 4b. New method M2 to M4 (if M1 passes): 28 Nov to 6 Dec"/><text class="tv" x="565.1" y="161">28 Nov to 6 Dec</text><text class="t" x="322" y="189" text-anchor="end">Phase 4c. Other improvements A to D</text><rect class="rng hov" x="411.8" y="176" width="147.3" height="18" rx="3" data-tip="Phase 4c. Other improvements A to D: 27 Nov to 6 Dec"/><text class="tv" x="565.1" y="189">27 Nov to 6 Dec</text><text class="t" x="322" y="217" text-anchor="end">Phase 5. Freeze, full run, final selection</text><rect class="rng hov" x="559.1" y="204" width="130.9" height="18" rx="3" data-tip="Phase 5. Freeze, full run, final selection: 6 Dec to 14 Dec"/><text class="tv" x="696.0" y="217">6 Dec to 14 Dec</text><line class="ref" x1="575.5" y1="0" x2="575.5" y2="234"/><text class="tt" x="580.5" y="12">Entry deadline, 7 Dec</text><line class="axis" x1="330" y1="0" x2="330" y2="234"/></svg><figcaption><b>Figure 2.</b> The new calendar. Day 0 is 22 November. The orange bars are the new method. Up to 4 phases run at the same time: Kaggle runs one part while you work on the next part.</figcaption></figure>
+<div class="tw"><table><thead><tr><th class="">Old plan (from 11 Nov)</th><th class="">New plan (from 22 Nov)</th><th class="">Change</th></tr></thead><tbody><tr><td class="">33 days</td><td class="">22 days</td><td class="">The phases are shorter and overlap more.</td></tr><tr><td class="">Phase 2 before phase 3</td><td class="">Phase 2 and phase 3 overlap from 24 Nov</td><td class="">Phase 3 starts with the origin list. The list does not need the practice set.</td></tr><tr><td class="">Freeze on day 25 (6 Dec)</td><td class="">Freeze on 6 Dec</td><td class="">No change in the date. The last 8 days are for the final checks.</td></tr><tr><td class="">Gate 4a on day 9 (20 Nov)</td><td class="">Gate 4a on 28 Nov</td><td class="">M2 to M4 have 8 days, not 12.</td></tr></tbody></table></div>
+<div class="caution"><b>Caution</b>The calendar is tight. It assumes full days, parallel work and no large fault. Section 12 tells you what to cut if you fall behind.</div>
+
+<h2 id="s3">3. Decisions to make today</h2>
+<div class="tw"><table><thead><tr><th class="">Decision</th><th class="">Options</th><th class="">My recommendation</th></tr></thead><tbody><tr><td class="">Compute level</td><td class="">Low: Kaggle free GPU, $0. Mid: add a rented 24 GB GPU, $50 to $150. High: a 48 to 80 GB GPU, $250 to $900.</td><td class="">Start with Low. Decide again on 28 Nov, after the M1 test. Part M2 is now cheaper (section 8), so Low or Mid can be sufficient.</td></tr><tr><td class="">Goal</td><td class="">Best rank, or learn the most.</td><td class="">Best rank with a reproducible pipeline.</td></tr><tr><td class="">Team</td><td class="">Work alone, or merge with a team before 7 December.</td><td class="">No recommendation. A merge is not possible after 7 December.</td></tr><tr><td class="">Parallel work</td><td class="">One phase at a time, or more.</td><td class="">You said that you can do more than one task. The calendar uses that. Keep one Kaggle run active at all times.</td></tr></tbody></table></div>
+<p>The prices are rough estimates from memory. Check the current prices before you pay.</p>
+
+<h2 id="s4">4. Phase 0: set up (22 Nov to 23 Nov)</h2>
+<p>I checked your folder and your Kaggle account on 22 November. Most of phase 0 is complete.</p>
+<div class="tw"><table><thead><tr><th class="">Step</th><th class="">Status on 22 Nov</th><th class="">Evidence</th></tr></thead><tbody><tr><td class="">1. Accept the competition rules</td><td class=""><span class="yes">Done</span></td><td class="">The Kaggle tool shows that you entered the competition.</td></tr><tr><td class="">2. Make free disk space</td><td class=""><span class="yes">Done</span></td><td class="">93 GB are free.</td></tr><tr><td class="">3. Make the project folders</td><td class=""><span class="yes">Done</span></td><td class="">I moved them into a clearer structure on 22 Nov. See START-HERE.html.</td></tr><tr><td class="">4. Download the competition data</td><td class=""><span class="yes">Done</span></td><td class=""><code>data/raw/</code> holds <code>train.parquet</code> (3.03 GB), <code>test.parquet</code> and <code>sample_submission.csv</code>.</td></tr><tr><td class="">5. Python environment with RDKit 2026.03.3</td><td class=""><span class="no">Not done</span></td><td class="">The base Anaconda Python on this computer has no RDKit.</td></tr><tr><td class="">6. Load test: 2,539,608 rows</td><td class=""><span class="no">Not done</span></td><td class="">No script in <code>src/</code> yet.</td></tr><tr><td class="">7. Start the experiment log</td><td class=""><span class="maybe">Started</span></td><td class="">I made <code>logs/experiments.csv</code> with the column names only.</td></tr></tbody></table></div>
+<h3>Steps that remain</h3>
+<ol start="5">
+<li>Make a Python environment with the same RDKit release as the scorer: 2026.03.3.</li>
+</ol>
+<pre><code>conda create -n casmi python=3.12 -y
+conda activate casmi
+pip install &quot;rdkit==2026.3.3&quot; pyarrow pandas numpy lightgbm</code></pre>
+<p>If pip does not find this exact release, look at the RDKit page on PyPI for its exact name.</p>
+<ol start="6">
+<li>Run the load test from section 13 of the dataset guide. Confirm 2,539,608 rows.</li>
+</ol>
+<pre><code>cd ~/Study/Comps/Enveda/Enveda
+python -c &quot;import pyarrow.parquet as pq; print(pq.ParquetFile(&#x27;data/raw/train.parquet&#x27;).metadata.num_rows)&quot;</code></pre>
+<ol start="7">
+<li>Use <code>logs/experiments.csv</code> for each experiment. Section 11 gives the columns.</li>
+</ol>
+<p>The zip file in <code>data/raw/</code> holds the same 3 files again (2.9 GB). You can delete it to free space. I did not delete it.</p>
+<div class="tw"><table><thead><tr><th class="">Gate 0</th><th class="">Pass condition</th><th class="">Status on 22 Nov</th></tr></thead><tbody><tr><td class="">Data</td><td class=""><code>data/raw/train.parquet</code> is on the disk and has 2,539,608 rows.</td><td class="">File is there. Row count not checked.</td></tr><tr><td class="">Scorer</td><td class="">You can calculate the official metric key for one SMILES.</td><td class="">Not yet: RDKit is missing.</td></tr><tr><td class="">Rules</td><td class="">Your Kaggle account shows that you entered the competition.</td><td class=""><span class="yes">Pass</span></td></tr></tbody></table></div>
+
+<h2 id="s5">5. Phase 1: baseline (22 Nov to 25 Nov)</h2>
+<p>The purpose is a reference score on your account. This is not your final method. Start it today, because the Kaggle queue can be slow.</p>
+<ol>
+<li>Open the <a href="https://www.kaggle.com/code/omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail">public 0.500 notebook</a>. Select "Copy and Edit". A second option is the <a href="https://www.kaggle.com/code/goodpjw2008/enveda-casmi-stack-aprior-uniq-lb-0-498">0.498 notebook</a>. A different team ran it again and also got 0.498.</li>
+<li>Do not change the code. Confirm that the 11 input datasets and the 1 input notebook (the scorer of popwenman) are attached. Confirm GPU T4 and internet off.</li>
+</ol>
+<div class="caution"><b>Caution</b>The save run of this notebook writes stand-in answers on purpose. The real pipeline runs only in the hidden scoring run. Do not judge the notebook by the save run output.</div>
+<ol start="3">
+<li>Select "Save Version", then "Save and Run All". The save run is short.</li>
+<li>When the run ends, open the notebook page and select "Submit". The hidden run needs some hours.</li>
+</ol>
+<div class="caution"><b>Caution</b>On 15 November, some teams saw submissions in the queue for up to 6 days (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/759394">thread 759394</a>). Submit on the first day. Do not wait for the last days of the competition.</div>
+<ol start="5">
+<li>Write the score in the log. Expect 0.48 to 0.500. One team reported 0.479 for a notebook with a page score of 0.500. Reruns of the same code differ by about 0.002.</li>
+<li>Download a copy of the notebook to <code>notebooks/baseline</code>.</li>
+</ol>
+<pre><code>kaggle kernels pull omerfarukmerey/casmi26-0-500-aprior-stack-fr-after-p5-tail -p notebooks/baseline -m</code></pre>
+<div class="caution"><b>Caution for other copied notebooks</b>Some copied notebooks detect the scoring run in a way that fails on a new account. Then they run a short empty path and still show COMPLETE (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760172">thread 760172</a>). Before you submit a different copy, search its code for <code>IS_RERUN</code>. The 0.500 notebook detects the scoring run by the test file content, which is safe.</div>
+<div class="tw"><table><thead><tr><th class="">Gate 1</th><th class="">Pass condition</th></tr></thead><tbody><tr><td class="">Score</td><td class="">Your account has one public score for the baseline.</td></tr><tr><td class="">Time</td><td class="">You know how long the hidden run needed.</td></tr></tbody></table></div>
+<div class="caution"><b>Caution</b>Before you select this baseline as a final submission, check each file that it loads. Each file needs public training code and permitted data (rule of 22 November). Phase 3 makes this list.</div>
+
+<h2 id="s6">6. Phase 2: practice test set (22 Nov to 27 Nov)</h2>
+<p>A practice test set is a set of molecules with known answers that the model did not train on. Its technical name is validation set. It is the most important tool of the project.</p>
+<ol>
+<li>Calculate the official metric key for each of the 277,566 different SMILES. Keep the result in <code>data/work/metric_key.parquet</code>.</li>
+<li>Select the held-out structures. Take all 250 structures of <code>enveda-np-examples</code>. Add about 500 natural-product structures from other libraries. Add about 500 <code>enveda-180</code> structures.</li>
+<li>Remove all rows of the held-out structures from the training data, in all libraries. Use the metric key.</li>
+<li>Make test molecules. For each held-out structure, draw 1 to 16 spectra, with the ten test adducts. Repeat 5 times with different random draws.</li>
+<li>Simulate the three classes. Class 1: keep other spectra of the structure in the library. Class 2: remove all its spectra. Class 3: also remove the structure from the candidates.</li>
+<li>Write one function <code>score(submission)</code>. It gives the MRR@25 for each class, and the total.</li>
+<li>Score the baseline output with it. Compare with the leaderboard score of phase 1.</li>
+</ol>
+<div class="caution"><b>Caution: two new lessons from other teams</b><ul>
+<li><b>Library spectra are too clean.</b> The test spectra come from a timsTOF instrument. They match library spectra less exactly than library spectra match each other. A practice set made only from library spectra said that the library match layer is bad. On the leaderboard, the same layer gave +0.007. Simulate class 1 with spectra from a different instrument.</li>
+<li><b>Add a "truth absent" control.</b> Remove the true structure from the library and test again (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/758541">thread 758541</a>). One library bonus gained 0.09 with the truth present and lost 0.07 to 0.30 without it.</li>
+</ul></div>
+<div class="tw"><table><thead><tr><th class="">Gate 2</th><th class="">Pass condition</th></tr></thead><tbody><tr><td class="">Agreement</td><td class="">For 2 different submissions, the practice order is the same as the leaderboard order.</td></tr><tr><td class="">Level</td><td class="">The weighted practice score is within about 0.02 of the leaderboard score.</td></tr><tr><td class="">Noise</td><td class="">You know how much the practice score changes between 2 random draws.</td></tr></tbody></table></div>
+<p>The recipe comes from <a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/748524">thread 748524</a>. The first class weights to try are 28%, 20% and 52%. They are a guess of one team. Adjust them until the gate passes.</p>
+
+<h2 id="s7">7. Phase 3: your own pipeline (24 Nov to 2 Dec)</h2>
+<p>The purpose did not change: each file that your notebook loads must be reproducible. The rule became easier on 22 November, so the work became smaller.</p>
+<div class="note"><b>Rule change of 22 November</b>The organizers wrote: you may use publicly shared datasets and checkpoints without a retrain. You remain responsible for the training code and the permitted data. A bit-identical rebuild is not necessary; a "reasonable delta" is acceptable (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753775">thread 753775</a>, <a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753662">thread 753662</a>, <a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756893">thread 756893</a>). A rebuild with public code from permitted data is also acceptable.</div>
+<ol>
+<li><b>First, make the origin list.</b> For each file that the baseline loads, write: the file, the code that made it, the data, the licence. Put it in <code>logs/origin-list.csv</code>.</li>
+<li><b>Then rebuild only the files without public code.</b> Keep the public files that have public code. Cite the code.</li>
+</ol>
+<div class="tw"><table><thead><tr><th class="n">Order</th><th class="">Part to check</th><th class="">From which data</th><th class="">What to do on 22 Nov</th><th class="">Check</th></tr></thead><tbody><tr><td class="n">1</td><td class="">The candidate index: structures sorted by mass, with the metric key.</td><td class="">COCONUT, LOTUS, PubChem, training structures.</td><td class="">COCONUT and PubChem are permitted. Keep the public index if its build code is public.</td><td class="">The correct structure is in the mass window for the held-out set.</td></tr><tr><td class="n">2</td><td class="">The reference spectrum library.</td><td class=""><code>train.parquet</code> and the open libraries.</td><td class="">The rebuilt GNPS library of taeyangg4 records the source of each row. GNPS MULTIPLEX and GNPS-NIST14-MATCHES are permitted (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/757307">thread 757307</a>).</td><td class="">Class 1 practice score.</td></tr><tr><td class="n">3</td><td class="">The fingerprint model.</td><td class=""><code>train.parquet</code>. A public training script exists.</td><td class="">Keep the public weights. Seven retrains by one team each lost 0.013 to 0.024 on the board.</td><td class="">Fingerprint similarity on held-out spectra.</td></tr><tr><td class="n">4</td><td class="">The neural scorer.</td><td class=""><code>train.parquet</code>. A public training notebook exists (about 2.3 hours on a T4 GPU).</td><td class="">Keep it. Its training notebook is public.</td><td class="">Class 2 practice score.</td></tr><tr><td class="n">5</td><td class="">The ranker training tables and the tree ranker.</td><td class="">Your own candidates and features.</td><td class="">Check first. Two shared tables have no full public generator (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/756893">thread 756893</a>). Rebuild them with public code, or replace them.</td><td class="">Total practice score.</td></tr><tr><td class="n">6</td><td class="">The final rules: rank 1 protection and duplicate removal.</td><td class="">No training.</td><td class="">Code only. Nothing to rebuild.</td><td class="">Total practice score.</td></tr></tbody></table></div>
+<div class="caution"><b>Caution</b>A list of selected fingerprint bit numbers also needs a reason for the choice (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/758233">thread 758233</a>). Write the rule that selected the bits in the origin list.</div>
+<div class="tw"><table><thead><tr><th class="">Gate 3</th><th class="">Pass condition</th></tr></thead><tbody><tr><td class="">Score</td><td class="">Your pipeline is within 0.01 of the baseline on the practice test set.</td></tr><tr><td class="">Origin</td><td class="">For each loaded file, the origin list names public code or a script in <code>src/</code>.</td></tr><tr><td class="">Run</td><td class="">The notebook runs on Kaggle with no internet.</td></tr></tbody></table></div>
+
+<h2 id="s8">8. Phase 4: improve (25 Nov to 6 Dec)</h2>
+<h3>4a. The new method, quick test (25 Nov to 28 Nov)</h3>
+<ol>
+<li>Download the 4 MIST models from Zenodo, record 23303289. Put them in a private Kaggle dataset.</li>
+<li>Write the code that gives MIST its input: the peaks and a candidate formula.</li>
+<li>Calculate the MIST similarity for each candidate. Add it as a new input of the ranker.</li>
+<li>Measure on the practice test set, 3 runs.</li>
+</ol>
+<div class="tw"><table><thead><tr><th class="">Gate 4a</th><th class="">Pass condition</th><th class="">If it fails</th></tr></thead><tbody><tr><td class="">M1 gain</td><td class="">The class 2 practice score increases in 3 runs.</td><td class="">Do not start M2. Go to 4c.</td></tr></tbody></table></div>
+<h3>4b. The new method, full form (28 Nov to 6 Dec, only if gate 4a passes)</h3>
+<ol>
+<li>Decide the compute level again.</li>
+<li>Get simulated spectra for the candidate pool. New option: download them from the ICEBERG atlas. It has predicted spectra for 91,424,208 PubChem structures. The organizers permit it as a library and as training data. Keep the download script.</li>
+<li>For structures that are not in the atlas, continue the simulator training on the timsTOF rows first. Then measure the simulator speed on 10,000 molecules.</li>
+<li>Simulate the rest of the candidate pool: COCONUT first, then LOTUS, then the training structures.</li>
+<li>Compare simulated and real spectra for 1,000 known molecules of <code>train.parquet</code>.</li>
+<li>Train your reader on real and simulated spectra. Hold out the practice structures for the test.</li>
+<li>Add parts M3 and M4 if time permits. The details are in the new-method page.</li>
+</ol>
+<div class="caution"><b>Caution</b>Copy each trained model and each training log to your computer before you stop a cloud machine. A stopped machine can lose its disk.</div>
+<h3>4c. Other improvements (27 Nov to 6 Dec)</h3>
+<div class="tw"><table><thead><tr><th class="">Order</th><th class="">Change</th><th class="">Evidence (updated 22 Nov)</th></tr></thead><tbody><tr><td class="">A</td><td class="">Accept more matches from more reference libraries.</td><td class="">The library match layer is worth +0.007 in public. Its limit 0.85 to 0.80 gave +0.006. A strict limit lost 0.007.</td></tr><tr><td class="">B</td><td class="">The mean of 3 to 5 scorers.</td><td class="">+0.001 for 2 scorers in public. Never replace a scorer: a weight change lost 0.006.</td></tr><tr><td class="">C</td><td class="">Train the ranker with class 1 examples that cross instruments.</td><td class="">One participant report. It also explains why practice sets misjudge layer A.</td></tr><tr><td class="">D</td><td class="">Isomer work on ranks 2 to 25 only.</td><td class="">The public base now has a learned fragment re-ranker on ranks 3 to 25 (+0.001). A learned isomer pick at rank 2 lost 0.124.</td></tr><tr><td class="">M5</td><td class="">Automatic steps across the test set.</td><td class="">Now in the public base: test-set network +0.004, adduct-pattern prior +0.003. Keep them. Do not retune them: every retune lost or tied.</td></tr><tr><td class="">M6</td><td class="">FRIGID for class 3, behind a gate.</td><td class="">Some public notebooks run it. No confirmed gain.</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th class="">Gate 4</th><th class="">Pass condition</th></tr></thead><tbody><tr><td class="">Each change</td><td class="">The practice score increases in 3 runs. No class decreases by more than the noise.</td></tr><tr><td class="">Leaderboard</td><td class="">Submit only changes that passed. Use 1 or 2 submissions each day.</td></tr></tbody></table></div>
+
+<h2 id="s9">9. Phase 5: finish (6 Dec to 14 Dec)</h2>
+<ol>
+<li><b>6 Dec: freeze.</b> Stop all new ideas. Correct faults only.</li>
+<li><b>6 to 8 Dec: full run.</b> Run the final notebook on Kaggle as the hidden run does. Measure the time. It must be less than 8 hours, to keep a margin.</li>
+<li><b>7 Dec: entry and merge deadline.</b> You already entered. A team merge is not possible after this day.</li>
+<li><b>8 to 10 Dec: second candidate.</b> Prepare a second submission that uses a different mix, for example without the generator.</li>
+<li><b>10 to 11 Dec: origin list.</b> Complete the list of each loaded file, its code, its data and its licence.</li>
+<li><b>12 to 13 Dec: select.</b> On the Kaggle submissions page, select 2 final submissions yourself.</li>
+<li><b>14 Dec, 23:59 UTC: deadline.</b> In India this is 15 December, 05:29.</li>
+</ol>
+<div class="tw"><table><thead><tr><th class="">Final selection</th><th class="">Rule</th></tr></thead><tbody><tr><td class="">Selection 1</td><td class="">The submission with the best practice score. It must be reproducible.</td></tr><tr><td class="">Selection 2</td><td class="">A different method with a good practice score. It must be reproducible.</td></tr><tr><td class="">Select both</td><td class="">The organizers cannot confirm that Kaggle fills the second slot for you. Select both yourself (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/749217">thread 749217</a>).</td></tr><tr><td class="">If one fails</td><td class="">If the organizers remove one selection, the other still counts (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/753502">thread 753502</a>).</td></tr><tr><td class="">Do not</td><td class="">Do not select by the public score only. About 69% of the test decides the final rank.</td></tr></tbody></table></div>
+
+<h2 id="s10">10. The daily loop</h2>
+<figure><svg viewBox="0 0 820 104" role="img" aria-label="The daily experiment loop"><rect class="box" x="0.5" y="4.5" width="143.8" height="95" rx="8"/><text class="stepn" x="10.0" y="23">1</text><text class="tt" x="24.0" y="23">One idea</text><text class="tm" x="10.0" y="42">Write what you</text><text class="tm" x="10.0" y="57">expect, before</text><text class="tm" x="10.0" y="72">the run.</text><line class="arrow" x1="147.8" y1="52.0" x2="161.8" y2="52.0"/><path class="arrowhead" d="M166.8 52.0 l-7 -4 v8 z"/><rect class="box" x="169.3" y="4.5" width="143.8" height="95" rx="8"/><text class="stepn" x="178.8" y="23">2</text><text class="tt" x="192.8" y="23">One change</text><text class="tm" x="178.8" y="42">Change one thing</text><text class="tm" x="178.8" y="57">only.</text><line class="arrow" x1="316.6" y1="52.0" x2="330.6" y2="52.0"/><path class="arrowhead" d="M335.6 52.0 l-7 -4 v8 z"/><rect class="box" x="338.1" y="4.5" width="143.8" height="95" rx="8"/><text class="stepn" x="347.6" y="23">3</text><text class="tt" x="361.6" y="23">Practice score</text><text class="tm" x="347.6" y="42">Run 3 times.</text><text class="tm" x="347.6" y="57">Look at each class.</text><line class="arrow" x1="485.4" y1="52.0" x2="499.4" y2="52.0"/><path class="arrowhead" d="M504.4 52.0 l-7 -4 v8 z"/><rect class="box" x="506.9" y="4.5" width="143.8" height="95" rx="8"/><text class="stepn" x="516.4" y="23">4</text><text class="tt" x="530.4" y="23">Decide</text><text class="tm" x="516.4" y="42">Keep it or</text><text class="tm" x="516.4" y="57">remove it.</text><line class="arrow" x1="654.2" y1="52.0" x2="668.2" y2="52.0"/><path class="arrowhead" d="M673.2 52.0 l-7 -4 v8 z"/><rect class="box" x="675.7" y="4.5" width="143.8" height="95" rx="8"/><text class="stepn" x="685.2" y="23">5</text><text class="tt" x="699.2" y="23">Record</text><text class="tm" x="685.2" y="42">Write the result</text><text class="tm" x="685.2" y="57">in the log.</text></svg><figcaption><b>Figure 3.</b> The loop for each experiment. One loop is one row in the log.</figcaption></figure>
+<ul>
+<li><b>Morning:</b> read the new organizer posts in the discussion. A rule can change. On 22 November, 10 organizer answers came in one day.</li>
+<li><b>Each day:</b> keep one Kaggle run active while you work on the next part.</li>
+<li><b>Day:</b> run 1 to 3 loops. Start long runs on Kaggle before a break.</li>
+<li><b>Evening:</b> write the log. Copy new models and logs to <code>models/</code> and <code>logs/</code>. Write the first task for the next day.</li>
+<li><b>Each Saturday:</b> check the GPU hours that remain for the week. Check the calendar against section 2.</li>
+</ul>
+
+<h2 id="s11">11. The experiment log</h2>
+<p>Keep one row for each experiment in <code>logs/experiments.csv</code>. I made this file on 22 November with the column names only. Without a log, you cannot tell a real gain from luck.</p>
+<div class="tw"><table><thead><tr><th class="">Column</th><th class="">Example</th><th class="">Why</th></tr></thead><tbody><tr><td class=""><code>date</code></td><td class="">2026-11-20</td><td class="">To find the run again.</td></tr><tr><td class=""><code>id</code></td><td class="">E017</td><td class="">A short name for the notebook version and the model files.</td></tr><tr><td class=""><code>change</code></td><td class="">Add MIST canopus_aug similarity to the ranker</td><td class="">One change only.</td></tr><tr><td class=""><code>expected</code></td><td class="">Class 2 up by 0.01</td><td class="">Written before the run. It keeps you honest.</td></tr><tr><td class=""><code>practice_c1</code>, <code>_c2</code>, <code>_c3</code>, <code>_total</code></td><td class="">0.930, 0.580, 0.020, 0.455</td><td class="">The mean of 3 runs.</td></tr><tr><td class=""><code>noise</code></td><td class="">0.004</td><td class="">The spread of the 3 runs.</td></tr><tr><td class=""><code>public_lb</code></td><td class="">0.489 or empty</td><td class="">Only if you submitted it.</td></tr><tr><td class=""><code>decision</code></td><td class="">keep / remove</td><td class="">The result of the loop.</td></tr><tr><td class=""><code>files</code></td><td class="">models/mist_feat_v1.parquet, src/make_mist_feat.py</td><td class="">The proof that you can make each file again.</td></tr></tbody></table></div>
+<p>The example numbers show the format only. They are not results.</p>
+
+<h2 id="s12">12. If you fall behind</h2>
+<div class="tw"><table><thead><tr><th class="">Situation</th><th class="">What to cut</th><th class="">What to keep</th></tr></thead><tbody><tr><td class="">Phase 2 is not complete on 27 Nov.</td><td class="">Parts M2 to M6. Change D.</td><td class="">The practice test set. It comes before all other work.</td></tr><tr><td class="">Phase 3 is not complete on 2 Dec.</td><td class="">Rebuilds of files that have public code.</td><td class="">The origin list. Rebuilds of files without public code.</td></tr><tr><td class="">Gate 4a fails on 28 Nov.</td><td class="">Parts M2 and M3.</td><td class="">Changes A to C and part M4.</td></tr><tr><td class="">The baseline is still in the queue on 25 Nov.</td><td class="">Nothing. Continue phases 2 and 3.</td><td class="">Submit a second copy only if the first one failed.</td></tr><tr><td class="">Less than 7 days remain and no gain is confirmed.</td><td class="">All new ideas.</td><td class="">The baseline with a complete origin list, and a clean final run.</td></tr><tr><td class="">The GPU hours are finished.</td><td class="">Training of new models.</td><td class="">Changes that need no training: A, the final rules.</td></tr></tbody></table></div>
+
+<h2 id="s13">13. Rules that you must not break</h2>
+<ul>
+<li>Do not use NIST library spectra, or a model that you train on NIST data. Do not use SIRIUS or CSI:FingerID.</li>
+<li>Do not load a file whose training code and permitted data are not public, in a final submission. A bit-identical rebuild is not necessary (22 November).</li>
+<li>Do not write an answer by hand. Do not use the visible test file to tune a model.</li>
+<li>Do not publish the competition data. Its licence is CC BY-NC 4.0 and it prohibits redistribution.</li>
+<li>Do not share code in private with a person who is not in your team.</li>
+<li>Put 1 to 25 structures in each row. Do not repeat a <code>molecule_id</code>.</li>
+<li>Keep the notebook below 9 hours with no internet.</li>
+</ul>
+<p>AI assistants are permitted. On 22 November the organizers wrote that participants can share competition data and code with them, if they follow the other rules (<a style="white-space:nowrap" href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/discussion/760683">thread 760683</a>).</p>
+<p>If you are not sure, ask in the discussion before you depend on a file or a model. The organizers answered such questions in 1 to 6 days.</p>
+
+<h2 id="s14">14. What I can do for you</h2>
+<div class="tw"><table><thead><tr><th class="">Task</th><th class="">I can do it</th><th class="">You must do it</th></tr></thead><tbody><tr><td class="">Accept the competition rules</td><td class=""></td><td class="">Yes. It is a legal agreement.</td></tr><tr><td class="">Download the data and make the folders</td><td class="">Yes, after you accept the rules.</td><td class=""></td></tr><tr><td class="">Write the scorer and the practice test set code</td><td class="">Yes.</td><td class="">Review the class weights.</td></tr><tr><td class="">Write the training scripts and the notebooks</td><td class="">Yes.</td><td class="">Start the runs on your Kaggle account, or approve each upload that I make.</td></tr><tr><td class="">Submit to the competition</td><td class="">Only with your clear approval for each submission.</td><td class="">Select the 2 final submissions.</td></tr><tr><td class="">Rent a cloud GPU and pay</td><td class=""></td><td class="">Yes. I do not enter payment data.</td></tr><tr><td class="">Read new discussion posts and summarise them</td><td class="">Yes.</td><td class=""></td></tr></tbody></table></div>
+<p class="meta">I wrote this text to the ASD-STE100 rules by hand. A small script checked the sentence length and the contractions.
+The commands are standard commands of the Kaggle tool. I did not run them against the full data. Updated on 2026-11-22.</p>
+
+</main><div id="tip"></div><script>
+(function(){var t=document.getElementById('tip');
+document.addEventListener('mousemove',function(e){var el=e.target.closest&&e.target.closest('[data-tip]');
+if(!el){t.style.display='none';return}t.textContent=el.getAttribute('data-tip');t.style.display='block';
+var x=e.clientX+14,y=e.clientY+14;if(x+t.offsetWidth>innerWidth-8)x=e.clientX-t.offsetWidth-10;if(y+t.offsetHeight>innerHeight-8)y=e.clientY-t.offsetHeight-10;
+t.style.left=x+'px';t.style.top=y+'px'});})();</script></body></html>

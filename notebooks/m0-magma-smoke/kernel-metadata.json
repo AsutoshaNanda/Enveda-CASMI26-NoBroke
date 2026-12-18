@@ -1,0 +1,18 @@
+{
+ "id": "itsasup/m0-magma-smoke",
+ "title": "m0-magma-smoke",
+ "code_file": "m0-magma-smoke.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "itsasup/casmi-glacier-tims",
+  "ahmedberatozer/casmi26-glacier"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,9 @@
+/data/
+/models/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.parquet
+submission*.csv
+.kaggle/

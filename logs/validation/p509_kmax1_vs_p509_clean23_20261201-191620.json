@@ -1,0 +1,87 @@
+{
+ "method": "p509_kmax1",
+ "base": "p509",
+ "tier": "clean23",
+ "suites": [
+  {
+   "suite": "clean0",
+   "molecules": 233,
+   "private_mean": 0.5880963793781975,
+   "private_sd": 0.029211890088218093,
+   "private_min": 0.5325959827457154,
+   "private_max": 0.6333977436704709,
+   "public_mean": 0.6041484950343772,
+   "public_sd": 0.026243493453648556,
+   "class1": NaN,
+   "class2": 0.460629066296827,
+   "class3": NaN
+  },
+  {
+   "suite": "clean0c3",
+   "molecules": 233,
+   "private_mean": 0.027606060606060606,
+   "private_sd": 0.00817910049967656,
+   "private_min": 0.013636363636363636,
+   "private_max": 0.04909090909090909,
+   "public_mean": 0.027166666666666662,
+   "public_sd": 0.013085190950927012,
+   "class1": NaN,
+   "class2": NaN,
+   "class3": 0.02110157367668097
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": NaN,
+  "more_class1_45_25_30": NaN,
+  "more_class3_15_20_65": NaN,
+  "equal_33_33_33": NaN
+ },
+ "compare": [
+  {
+   "suite": "clean0",
+   "private_gain": 0.0014659090909090843,
+   "wins": 20,
+   "losses": 0,
+   "public_gain": 0.0016250000000000043,
+   "public_min": 0.0,
+   "public_max": 0.006000000000000005,
+   "molecules_up": 2,
+   "molecules_down": 0
+  },
+  {
+   "suite": "clean0c3",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "verdict": "REJECT",
+  "reasons": [
+   "P(gain > 0) is 87% by structure resampling (needs 90%)"
+  ],
+  "warnings": [
+   "wins on only 50% of private boards (warning below 60%)",
+   "class 1 is not in this test; the result says nothing about it"
+  ],
+  "private_gain_mean": 0.0007329545454545422,
+  "board_win_share": 0.5,
+  "boards": 40,
+  "bootstrap": {
+   "gain": 0.00043524841236033637,
+   "ci90": [
+    0.0,
+    0.0012773589921929148
+   ],
+   "p_positive": 0.8735,
+   "noise_sd": 0.0004211229335722241,
+   "structures": 233
+  }
+ }
+}

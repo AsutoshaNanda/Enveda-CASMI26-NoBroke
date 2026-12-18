@@ -1,0 +1,14 @@
+{
+ "practice": {
+  "p509": 0.8946,
+  "p505": 0.9156
+ },
+ "board": {
+  "p505": 0.505,
+  "p509": 0.509
+ },
+ "suite": "slow0",
+ "molecules_scored": 62,
+ "source": "logs/validation/p509_vs_p505_slow_20261129-114903.md (private mean, same 62 molecules)",
+ "note": "93 non-timsTOF molecules left out (L25); 245 class 2/3 molecules left out for outside spectra (L21, L26)"
+}

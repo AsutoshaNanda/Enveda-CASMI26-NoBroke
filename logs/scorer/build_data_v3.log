@@ -1,0 +1,36 @@
+20:13:10 excluded keys 1883
+20:13:11 train rows 2539608 structures 274195
+20:13:13 heavy 500-800 Da: held out 1200
+20:13:13 heavy 800-1160 Da: held out 800
+20:13:13 heavy 1160-1500 Da: held out 79
+20:13:13 heavy 1500-1000000 Da: held out 29
+20:13:13 fold-0 timsTOF candidates 35804 val 3000 test 3000 hval 1055 htest 1053
+20:13:13 {'train': 264517, 'test': 3000, 'val': 3000, 'excluded': 1570, 'hval': 1055, 'htest': 1053}
+20:13:15 train structures not in the pool 5
+20:13:16 candidate structures 710706 formulas 116192
+20:13:17 formula groups 51005
+20:13:23 row group 1/21: kept 130468 spectra
+20:13:28 row group 2/21: kept 261069 spectra
+20:13:33 row group 3/21: kept 391640 spectra
+20:13:38 row group 4/21: kept 522268 spectra
+20:13:43 row group 5/21: kept 652830 spectra
+20:13:48 row group 6/21: kept 783492 spectra
+20:13:52 row group 7/21: kept 914024 spectra
+20:13:57 row group 8/21: kept 1044659 spectra
+20:14:02 row group 9/21: kept 1173643 spectra
+20:14:06 row group 10/21: kept 1296940 spectra
+20:14:08 row group 11/21: kept 1419802 spectra
+20:14:12 row group 12/21: kept 1540676 spectra
+20:14:14 row group 13/21: kept 1667167 spectra
+20:14:16 row group 14/21: kept 1796707 spectra
+20:14:17 row group 15/21: kept 1926010 spectra
+20:14:19 row group 16/21: kept 2055370 spectra
+20:14:21 row group 17/21: kept 2173752 spectra
+20:14:22 row group 18/21: kept 2289252 spectra
+20:14:24 row group 19/21: kept 2401545 spectra
+20:14:25 row group 20/21: kept 2448403 spectra
+20:14:25 row group 21/21: kept 2448403 spectra
+20:14:25 spectra kept 2448403 empty after the peak filter 13555
+20:14:26 leak check {'excluded_keys': 1883, 'train_structures': 264517, 'val_structures': 3000, 'test_structures': 3000, 'np_panel_structures_with_spectra': 0, 'train_in_excluded': 0, 'train_in_val_or_test': 0, 'train_negatives_in_excluded': 0, 'train_negatives_in_val_or_test': 0, 'hval_structures': 1055, 'htest_structures': 1053, 'val_in_excluded': 0, 'test_in_excluded': 0, 'heavy_in_excluded': 0, 'val_test_overlap': 0, 'spectra_of_excluded_structures': 0, 'train_spectrum_structures': 264503, 'passed': True}
+eval spectra 59389 peaks 12368771
+2026-12-06T14:44:34Z BUILD_V3_DONE rc=0

@@ -1,0 +1,30 @@
+13:08:32 excluded keys 1883
+13:08:34 train rows 2539608 structures 274195
+13:08:39 fold-0 timsTOF candidates 35804 val 3000 test 3000
+13:08:44 {'train': 266625, 'test': 3000, 'val': 3000, 'excluded': 1570}
+13:08:54 train structures not in the pool 5
+13:08:58 candidate structures 710706 formulas 116192
+13:09:06 formula groups 51005
+13:09:34 row group 1/21: kept 130468 spectra
+13:10:01 row group 2/21: kept 261069 spectra
+13:10:28 row group 3/21: kept 391640 spectra
+13:10:57 row group 4/21: kept 522268 spectra
+13:11:28 row group 5/21: kept 652830 spectra
+13:11:55 row group 6/21: kept 783492 spectra
+13:12:23 row group 7/21: kept 914024 spectra
+13:12:54 row group 8/21: kept 1044659 spectra
+13:13:27 row group 9/21: kept 1173650 spectra
+13:13:49 row group 10/21: kept 1296968 spectra
+13:14:02 row group 11/21: kept 1419881 spectra
+13:14:25 row group 12/21: kept 1540787 spectra
+13:14:36 row group 13/21: kept 1667370 spectra
+13:14:45 row group 14/21: kept 1796910 spectra
+13:14:54 row group 15/21: kept 1926213 spectra
+13:15:03 row group 16/21: kept 2055573 spectra
+13:15:12 row group 17/21: kept 2174845 spectra
+13:15:19 row group 18/21: kept 2291686 spectra
+13:15:26 row group 19/21: kept 2405425 spectra
+13:15:30 row group 20/21: kept 2452283 spectra
+13:15:30 row group 21/21: kept 2452283 spectra
+13:15:32 spectra kept 2452283 empty after the peak filter 9675
+13:15:33 leak check {'excluded_keys': 1883, 'train_structures': 266625, 'val_structures': 3000, 'test_structures': 3000, 'np_panel_structures_with_spectra': 0, 'train_in_excluded': 0, 'train_in_val_or_test': 0, 'train_negatives_in_excluded': 0, 'train_negatives_in_val_or_test': 0, 'val_in_excluded': 0, 'test_in_excluded': 0, 'val_test_overlap': 0, 'spectra_of_excluded_structures': 0, 'train_spectrum_structures': 266612, 'passed': True}

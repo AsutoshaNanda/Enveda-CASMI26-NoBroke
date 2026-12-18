@@ -1,0 +1,31 @@
+'/enveda-scorer/data/groups.npz'
+2026-12-06T08:02:05Z put data/work/scorer/groups.npz -> /enveda-scorer/data/groups.npz rc=0
+'/enveda-scorer/data/structs.parquet'
+2026-12-06T08:02:13Z put data/work/scorer/structs.parquet -> /enveda-scorer/data/structs.parquet rc=0
+✓ Uploaded file 'data/work/scorer/split.csv' to '/enveda-scorer/data/split.csv'
+2026-12-06T08:02:19Z put data/work/scorer/split.csv -> /enveda-scorer/data/split.csv rc=0
+'/enveda-scorer/data/eval_peaks.npz'
+2026-12-06T08:02:44Z put data/work/scorer/eval_peaks.npz -> /enveda-scorer/data/eval_peaks.npz rc=0
+'/enveda-scorer/data/leak_check.json'
+2026-12-06T08:02:47Z put data/work/scorer/leak_check.json -> /enveda-scorer/data/leak_check.json rc=0
+✓ Uploaded file 'data/work/scorer/fps.npz' to '/enveda-scorer/data/fps.npz'
+2026-12-06T08:04:13Z put data/work/scorer/fps.npz -> /enveda-scorer/data/fps.npz rc=0
+'/enveda-scorer/data/spectra.npz'
+2026-12-06T08:06:41Z put data/work/scorer/spectra.npz -> /enveda-scorer/data/spectra.npz rc=0
+'/enveda-scorer/dreams/dreams_minimal_model.py'
+2026-12-06T08:06:45Z put data/external/scorer_inputs/dreams/dreams_minimal_model.py -> /enveda-scorer/dreams/dreams_minimal_model.py rc=0
+'/enveda-scorer/dreams/embedding_model_state_dict.pt'
+2026-12-06T08:07:32Z put data/external/scorer_inputs/dreams/embedding_model_state_dict.pt -> /enveda-scorer/dreams/embedding_model_state_dict.pt rc=0
+'/enveda-scorer/fpnet/casmi/__init__.py'
+2026-12-06T08:07:36Z put data/external/scorer_inputs/fpnet_stage/casmi/__init__.py -> /enveda-scorer/fpnet/casmi/__init__.py rc=0
+'/enveda-scorer/fpnet/casmi/chem.py'
+2026-12-06T08:07:40Z put data/external/scorer_inputs/fpnet_stage/casmi/chem.py -> /enveda-scorer/fpnet/casmi/chem.py rc=0
+'/enveda-scorer/fpnet/casmi/fpnet.py'
+2026-12-06T08:07:43Z put data/external/scorer_inputs/fpnet_stage/casmi/fpnet.py -> /enveda-scorer/fpnet/casmi/fpnet.py rc=0
+'/enveda-scorer/fpnet/casmi/spectra.py'
+2026-12-06T08:07:47Z put data/external/scorer_inputs/fpnet_stage/casmi/spectra.py -> /enveda-scorer/fpnet/casmi/spectra.py rc=0
+'/enveda-scorer/fpnet/fpnet_fold0.pt'
+2026-12-06T08:08:19Z put data/external/scorer_inputs/fpnet/fpnet_fold0.pt -> /enveda-scorer/fpnet/fpnet_fold0.pt rc=0
+'/enveda-scorer/fpnet/pool_fp.npy'
+2026-12-06T08:09:51Z put data/external/scorer_inputs/pool/pool_fp.npy -> /enveda-scorer/fpnet/pool_fp.npy rc=0
+2026-12-06T08:09:51Z UPLOAD_DONE

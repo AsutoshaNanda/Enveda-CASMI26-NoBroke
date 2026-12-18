@@ -1,0 +1,109 @@
+{
+ "method": "libsearch3",
+ "base": "libsearch10",
+ "tier": "quick",
+ "suites": [
+  {
+   "suite": "draw0",
+   "molecules": 1169,
+   "private_mean": 0.19154718614718616,
+   "private_sd": 0.03020331791239794,
+   "private_min": 0.1529004329004329,
+   "private_max": 0.2672727272727273,
+   "public_mean": 0.18857142857142858,
+   "public_sd": 0.03598854626774591,
+   "class1": 0.7676730486008836,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_shift",
+   "molecules": 1169,
+   "private_mean": 0.22328790140340943,
+   "private_sd": 0.03226860298581611,
+   "private_min": 0.1708776072412436,
+   "private_max": 0.3181818181818182,
+   "public_mean": 0.21032294372294374,
+   "public_sd": 0.03822351223236597,
+   "class1": 0.7505448059116949,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "edge_absent2",
+   "molecules": 1169,
+   "private_mean": 0.0,
+   "private_sd": 0.0,
+   "private_min": 0.0,
+   "private_max": 0.0,
+   "public_mean": 0.0,
+   "public_sd": 0.0,
+   "class1": NaN,
+   "class2": 0.0,
+   "class3": NaN
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.19516089914226553,
+  "more_class1_45_25_30": 0.3136514450500697,
+  "more_class3_15_20_65": 0.10455048168335657,
+  "equal_33_33_33": 0.23233440374079228
+ },
+ "compare": [
+  {
+   "suite": "draw0",
+   "private_gain": -0.037343722943722936,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.03010857142857143,
+   "public_min": -0.06000000000000005,
+   "public_max": -0.008000000000000007,
+   "molecules_up": 5,
+   "molecules_down": 3
+  },
+  {
+   "suite": "edge_shift",
+   "private_gain": -0.007068375652867638,
+   "wins": 1,
+   "losses": 19,
+   "public_gain": -0.009928484848484844,
+   "public_min": -0.03687272727272725,
+   "public_max": 0.0040000000000000036,
+   "molecules_up": 5,
+   "molecules_down": 7
+  },
+  {
+   "suite": "edge_absent2",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0373 is not above 0",
+   "wins on 0% of private boards (needs 75%)",
+   "P(gain > 0) is 20% by structure resampling (needs 90%)"
+  ],
+  "warnings": [],
+  "private_gain_mean": -0.037343722943722936,
+  "board_win_share": 0.0,
+  "boards": 20,
+  "bootstrap": {
+   "gain": -0.03500159716060337,
+   "ci90": [
+    -0.09707518534013523,
+    0.0013713596428815479
+   ],
+   "p_positive": 0.197,
+   "noise_sd": 0.03226041191875699,
+   "structures": 1169
+  }
+ }
+}

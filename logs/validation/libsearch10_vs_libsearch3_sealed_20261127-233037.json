@@ -1,0 +1,83 @@
+{
+ "method": "libsearch10",
+ "base": "libsearch3",
+ "tier": "sealed",
+ "suites": [
+  {
+   "suite": "sealed0",
+   "molecules": 400,
+   "private_mean": 0.21442948717948712,
+   "private_sd": 0.02533755896259917,
+   "private_min": 0.17448717948717948,
+   "private_max": 0.2603846153846154,
+   "public_mean": 0.2096153846153846,
+   "public_sd": 0.031976484923809764,
+   "class1": 0.7475071225071225,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "sealed1",
+   "molecules": 400,
+   "private_mean": 0.2276610576923077,
+   "private_sd": 0.025000064597199327,
+   "private_min": 0.1803846153846154,
+   "private_max": 0.2784134615384615,
+   "public_mean": 0.2389903846153846,
+   "public_sd": 0.04971683383569296,
+   "class1": 0.8000565610859729,
+   "class2": 0.0,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.18150055676312238,
+  "more_class1_45_25_30": 0.30566592758698885,
+  "more_class3_15_20_65": 0.09394926778647708,
+  "equal_33_33_33": 0.21921495816844647
+ },
+ "compare": [
+  {
+   "suite": "sealed0",
+   "private_gain": -0.005181818181818181,
+   "wins": 0,
+   "losses": 19,
+   "public_gain": -0.005863636363636361,
+   "public_min": -0.014999999999999986,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 2
+  },
+  {
+   "suite": "sealed1",
+   "private_gain": 0.018749999999999996,
+   "wins": 20,
+   "losses": 0,
+   "public_gain": 0.021500000000000005,
+   "public_min": 0.0,
+   "public_max": 0.05500000000000002,
+   "molecules_up": 3,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": true,
+  "reasons": [],
+  "warnings": [
+   "sealed verdict: CONFIRMED"
+  ],
+  "private_gain_mean": 0.006784090909090909,
+  "board_win_share": 0.5,
+  "boards": 40,
+  "bootstrap": {
+   "gain": 0.008903381006745049,
+   "ci90": [
+    -0.0030537782078933957,
+    0.02262522177124129
+   ],
+   "p_positive": 0.838,
+   "noise_sd": 0.007849336303768942,
+   "structures": 400
+  }
+ }
+}

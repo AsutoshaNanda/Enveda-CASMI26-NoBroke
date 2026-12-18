@@ -1,0 +1,246 @@
+2026-12-06T14:46:30Z start full2b: --steps 30000 --eval_every 2000 --max_hours 6 --tta 8 --aug 0.2 --train_layers 7
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/theehidddenone/main/ap-tVqIh3vqvJdTA79Ls4q48Y
+✓ Created objects.
+├── 🔨 Created mount 
+│   ~/Study/Comps/Enveda/Enveda/src/scorer/modal_app.py
+├── 🔨 Created mount ~/Study/Comps/Enveda/Enveda/src/scorer
+├── 🔨 Created function train_job.
+└── 🔨 Created function fpnet_job.
+╭─ Modal Warning ──────────────────────────────────────────────────────────────╮
+│ Version 1.1.3 of `modal` is deprecated. Starting January 01, 2027, it can no │
+│ longer be used to start new apps, such as with `modal run` or `modal serve`, │
+│ and on January 31, 2027 it will be retired. Please upgrade to the latest     │
+│ version using `uv pip install --upgrade modal`.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+14:46:44 spectra 2448403 structures 710706 device cuda
+14:46:45 val groups 3916
+14:46:45 test groups 3894
+14:46:45 hval groups 947
+14:46:45 htest groups 970
+14:46:45 train spectra 2376712 with >= 1 isomer negative 2187059 median negatives 35.0
+14:46:49 trainable params 101012481 dreams trainable 89160704
+14:47:10 step 100 loss 4.1631 scale 10.03 0.205s/step
+14:47:29 step 200 loss 3.4919 scale 10.23 0.201s/step
+14:47:49 step 300 loss 3.0461 scale 10.56 0.199s/step
+14:48:08 step 400 loss 2.7748 scale 11.03 0.199s/step
+14:48:28 step 500 loss 2.5805 scale 11.63 0.197s/step
+14:48:47 step 600 loss 2.4292 scale 12.28 0.197s/step
+14:49:07 step 700 loss 2.2868 scale 12.97 0.198s/step
+14:49:27 step 800 loss 2.1696 scale 13.66 0.198s/step
+14:49:47 step 900 loss 2.0723 scale 14.34 0.198s/step
+14:50:07 step 1000 loss 1.9921 scale 14.98 0.198s/step
+14:50:27 step 1100 loss 1.9173 scale 15.61 0.198s/step
+14:50:46 step 1200 loss 1.8656 scale 16.24 0.198s/step
+14:51:06 step 1300 loss 1.8137 scale 16.85 0.198s/step
+14:51:26 step 1400 loss 1.7462 scale 17.48 0.198s/step
+14:51:46 step 1500 loss 1.6990 scale 18.09 0.198s/step
+14:52:06 step 1600 loss 1.6751 scale 18.67 0.198s/step
+14:52:26 step 1700 loss 1.6358 scale 19.21 0.198s/step
+14:52:46 step 1800 loss 1.6091 scale 19.71 0.198s/step
+14:53:06 step 1900 loss 1.5827 scale 20.22 0.199s/step
+14:53:26 step 2000 loss 1.5503 scale 20.72 0.199s/step
+14:53:34 EVAL {"step": 2000, "hours": 0.112, "val_c25": {"n": 3916, "top1": 0.7553626149131767, "mrr": 0.8523912798479609, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.6404494382022472, "mrr": 0.7679276496836572, "mean_cands": 72.83120531154239}}
+14:53:55 step 2100 loss 1.5318 scale 21.22 0.203s/step
+14:54:14 step 2200 loss 1.4794 scale 21.71 0.202s/step
+14:54:34 step 2300 loss 1.4726 scale 22.20 0.202s/step
+14:54:54 step 2400 loss 1.4567 scale 22.64 0.202s/step
+14:55:15 step 2500 loss 1.4226 scale 23.10 0.202s/step
+14:55:34 step 2600 loss 1.4030 scale 23.60 0.202s/step
+14:55:54 step 2700 loss 1.3924 scale 24.02 0.202s/step
+14:56:14 step 2800 loss 1.3611 scale 24.47 0.202s/step
+14:56:34 step 2900 loss 1.3529 scale 24.89 0.202s/step
+14:56:54 step 3000 loss 1.3467 scale 25.28 0.202s/step
+14:57:14 step 3100 loss 1.3263 scale 25.70 0.202s/step
+14:57:34 step 3200 loss 1.3157 scale 26.13 0.202s/step
+14:57:55 step 3300 loss 1.2873 scale 26.61 0.202s/step
+14:58:15 step 3400 loss 1.2815 scale 26.93 0.202s/step
+14:58:35 step 3500 loss 1.2761 scale 27.29 0.202s/step
+14:58:55 step 3600 loss 1.2509 scale 27.69 0.202s/step
+14:59:14 step 3700 loss 1.2369 scale 28.08 0.201s/step
+14:59:35 step 3800 loss 1.2398 scale 28.40 0.201s/step
+14:59:54 step 3900 loss 1.2134 scale 28.70 0.201s/step
+15:00:14 step 4000 loss 1.2261 scale 29.01 0.201s/step
+15:00:21 EVAL {"step": 4000, "hours": 0.225, "val_c25": {"n": 3916, "top1": 0.7992849846782432, "mrr": 0.8813821454684058, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.6876915219611849, "mrr": 0.8037667545439914, "mean_cands": 72.83120531154239}}
+15:00:42 step 4100 loss 1.1843 scale 29.38 0.203s/step
+15:01:02 step 4200 loss 1.1836 scale 29.67 0.203s/step
+15:01:21 step 4300 loss 1.1721 scale 30.01 0.203s/step
+15:01:41 step 4400 loss 1.1717 scale 30.26 0.203s/step
+15:02:01 step 4500 loss 1.1601 scale 30.60 0.203s/step
+15:02:21 step 4600 loss 1.1517 scale 30.92 0.203s/step
+15:02:41 step 4700 loss 1.1207 scale 31.25 0.203s/step
+15:03:01 step 4800 loss 1.1238 scale 31.58 0.203s/step
+15:03:22 step 4900 loss 1.1112 scale 31.79 0.203s/step
+15:03:41 step 5000 loss 1.1054 scale 32.09 0.202s/step
+15:04:02 step 5100 loss 1.0891 scale 32.41 0.202s/step
+15:04:22 step 5200 loss 1.1014 scale 32.54 0.203s/step
+15:04:43 step 5300 loss 1.0927 scale 32.88 0.203s/step
+15:05:02 step 5400 loss 1.0806 scale 33.09 0.202s/step
+15:05:22 step 5500 loss 1.0635 scale 33.35 0.202s/step
+15:05:42 step 5600 loss 1.0608 scale 33.65 0.202s/step
+15:06:02 step 5700 loss 1.0610 scale 33.81 0.202s/step
+15:06:22 step 5800 loss 1.0512 scale 34.06 0.202s/step
+15:06:42 step 5900 loss 1.0499 scale 34.27 0.202s/step
+15:07:02 step 6000 loss 1.0255 scale 34.60 0.202s/step
+15:07:08 EVAL {"step": 6000, "hours": 0.339, "val_c25": {"n": 3916, "top1": 0.8235444330949949, "mrr": 0.8970028932816552, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.7267620020429009, "mrr": 0.8299517759232284, "mean_cands": 72.83120531154239}}
+15:07:29 step 6100 loss 1.0253 scale 34.69 0.203s/step
+15:07:49 step 6200 loss 1.0193 scale 34.89 0.203s/step
+15:08:09 step 6300 loss 1.0049 scale 35.12 0.203s/step
+15:08:30 step 6400 loss 0.9912 scale 35.48 0.203s/step
+15:08:50 step 6500 loss 0.9971 scale 35.54 0.203s/step
+15:09:11 step 6600 loss 0.9875 scale 35.75 0.203s/step
+15:09:31 step 6700 loss 0.9969 scale 35.82 0.203s/step
+15:09:51 step 6800 loss 0.9859 scale 35.97 0.203s/step
+15:10:11 step 6900 loss 0.9739 scale 36.19 0.203s/step
+15:10:31 step 7000 loss 0.9643 scale 36.38 0.203s/step
+15:10:51 step 7100 loss 0.9536 scale 36.69 0.203s/step
+15:11:11 step 7200 loss 0.9349 scale 36.88 0.203s/step
+15:11:31 step 7300 loss 0.9454 scale 37.02 0.203s/step
+15:11:51 step 7400 loss 0.9437 scale 37.16 0.203s/step
+15:12:10 step 7500 loss 0.9417 scale 37.34 0.203s/step
+15:12:30 step 7600 loss 0.9287 scale 37.56 0.203s/step
+15:12:50 step 7700 loss 0.9287 scale 37.69 0.203s/step
+15:13:10 step 7800 loss 0.9150 scale 37.83 0.203s/step
+15:13:29 step 7900 loss 0.8985 scale 38.06 0.203s/step
+15:13:49 step 8000 loss 0.9023 scale 38.22 0.202s/step
+15:13:55 EVAL {"step": 8000, "hours": 0.452, "val_c25": {"n": 3916, "top1": 0.8345250255362615, "mrr": 0.9028590198218175, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.7395301327885597, "mrr": 0.8401557674721739, "mean_cands": 72.83120531154239}}
+15:14:16 step 8100 loss 0.9137 scale 38.22 0.203s/step
+15:14:36 step 8200 loss 0.8948 scale 38.44 0.203s/step
+15:14:55 step 8300 loss 0.8919 scale 38.64 0.203s/step
+15:15:15 step 8400 loss 0.8831 scale 38.88 0.203s/step
+15:15:35 step 8500 loss 0.8842 scale 38.91 0.203s/step
+15:15:54 step 8600 loss 0.8837 scale 39.07 0.203s/step
+15:16:14 step 8700 loss 0.8682 scale 39.39 0.203s/step
+15:16:33 step 8800 loss 0.8672 scale 39.45 0.203s/step
+15:16:53 step 8900 loss 0.8655 scale 39.57 0.203s/step
+15:17:12 step 9000 loss 0.8416 scale 39.78 0.203s/step
+15:17:32 step 9100 loss 0.8472 scale 39.88 0.203s/step
+15:17:51 step 9200 loss 0.8478 scale 40.17 0.202s/step
+15:18:11 step 9300 loss 0.8515 scale 40.31 0.202s/step
+15:18:30 step 9400 loss 0.8381 scale 40.37 0.202s/step
+15:18:50 step 9500 loss 0.8375 scale 40.60 0.202s/step
+15:19:10 step 9600 loss 0.8249 scale 40.73 0.202s/step
+15:19:29 step 9700 loss 0.8191 scale 40.93 0.202s/step
+15:19:49 step 9800 loss 0.8173 scale 40.92 0.202s/step
+15:20:08 step 9900 loss 0.8143 scale 41.04 0.202s/step
+15:20:27 step 10000 loss 0.8102 scale 41.24 0.202s/step
+15:20:34 EVAL {"step": 10000, "hours": 0.562, "val_c25": {"n": 3916, "top1": 0.8419305413687436, "mrr": 0.9087871061664473, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.7568947906026557, "mrr": 0.8512071329017211, "mean_cands": 72.83120531154239}}
+15:20:54 step 10100 loss 0.8043 scale 41.47 0.203s/step
+15:21:14 step 10200 loss 0.8047 scale 41.51 0.202s/step
+15:21:35 step 10300 loss 0.8007 scale 41.72 0.202s/step
+15:21:55 step 10400 loss 0.8062 scale 41.76 0.202s/step
+15:22:14 step 10500 loss 0.7977 scale 41.91 0.202s/step
+15:22:34 step 10600 loss 0.7859 scale 42.07 0.202s/step
+15:22:54 step 10700 loss 0.7813 scale 42.18 0.202s/step
+15:23:14 step 10800 loss 0.7912 scale 42.33 0.202s/step
+15:23:35 step 10900 loss 0.7726 scale 42.42 0.202s/step
+15:23:54 step 11000 loss 0.7727 scale 42.52 0.202s/step
+15:24:14 step 11100 loss 0.7734 scale 42.55 0.202s/step
+15:24:34 step 11200 loss 0.7709 scale 42.73 0.202s/step
+15:24:53 step 11300 loss 0.7490 scale 42.92 0.202s/step
+15:25:13 step 11400 loss 0.7631 scale 43.05 0.202s/step
+15:25:33 step 11500 loss 0.7539 scale 43.22 0.202s/step
+15:25:52 step 11600 loss 0.7408 scale 43.33 0.202s/step
+15:26:11 step 11700 loss 0.7307 scale 43.43 0.202s/step
+15:26:31 step 11800 loss 0.7384 scale 43.51 0.202s/step
+15:26:51 step 11900 loss 0.7306 scale 43.70 0.202s/step
+15:27:10 step 12000 loss 0.7199 scale 43.86 0.202s/step
+15:27:17 EVAL {"step": 12000, "hours": 0.674, "val_c25": {"n": 3916, "top1": 0.8521450459652706, "mrr": 0.915088219081452, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.767364657814096, "mrr": 0.8596076644950479, "mean_cands": 72.83120531154239}}
+15:27:37 step 12100 loss 0.7373 scale 43.94 0.202s/step
+15:27:57 step 12200 loss 0.7069 scale 44.09 0.202s/step
+15:28:17 step 12300 loss 0.7185 scale 44.30 0.202s/step
+15:28:36 step 12400 loss 0.7306 scale 44.33 0.202s/step
+15:28:56 step 12500 loss 0.7157 scale 44.40 0.202s/step
+15:29:15 step 12600 loss 0.7159 scale 44.65 0.202s/step
+15:29:35 step 12700 loss 0.7074 scale 44.80 0.202s/step
+15:29:55 step 12800 loss 0.6914 scale 45.08 0.202s/step
+15:30:15 step 12900 loss 0.7068 scale 45.01 0.202s/step
+15:30:35 step 13000 loss 0.7094 scale 45.01 0.202s/step
+15:30:54 step 13100 loss 0.6958 scale 45.12 0.202s/step
+15:31:14 step 13200 loss 0.6817 scale 45.28 0.202s/step
+15:31:34 step 13300 loss 0.6859 scale 45.36 0.202s/step
+15:31:54 step 13400 loss 0.6831 scale 45.41 0.202s/step
+15:32:14 step 13500 loss 0.6826 scale 45.63 0.202s/step
+15:32:34 step 13600 loss 0.6789 scale 45.73 0.202s/step
+15:32:54 step 13700 loss 0.6684 scale 45.93 0.202s/step
+15:33:13 step 13800 loss 0.6738 scale 46.07 0.202s/step
+15:33:32 step 13900 loss 0.6613 scale 46.37 0.202s/step
+15:33:52 step 14000 loss 0.6676 scale 46.34 0.202s/step
+15:33:59 EVAL {"step": 14000, "hours": 0.786, "val_c25": {"n": 3916, "top1": 0.8600612870275791, "mrr": 0.9196442303220381, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.7816649642492339, "mrr": 0.8686666251961791, "mean_cands": 72.83120531154239}}
+15:34:20 step 14100 loss 0.6575 scale 46.51 0.202s/step
+15:34:39 step 14200 loss 0.6468 scale 46.75 0.202s/step
+15:34:58 step 14300 loss 0.6512 scale 46.81 0.202s/step
+15:35:18 step 14400 loss 0.6456 scale 46.89 0.202s/step
+15:35:39 step 14500 loss 0.6514 scale 46.97 0.202s/step
+15:35:59 step 14600 loss 0.6496 scale 46.97 0.202s/step
+15:36:20 step 14700 loss 0.6354 scale 47.17 0.202s/step
+15:36:40 step 14800 loss 0.6430 scale 47.21 0.202s/step
+15:37:00 step 14900 loss 0.6258 scale 47.45 0.202s/step
+15:37:19 step 15000 loss 0.6342 scale 47.51 0.202s/step
+15:37:39 step 15100 loss 0.6237 scale 47.62 0.202s/step
+15:37:59 step 15200 loss 0.6284 scale 47.74 0.202s/step
+15:38:19 step 15300 loss 0.6141 scale 47.93 0.202s/step
+15:38:40 step 15400 loss 0.6231 scale 48.09 0.202s/step
+15:39:00 step 15500 loss 0.6185 scale 48.17 0.202s/step
+15:39:20 step 15600 loss 0.6150 scale 48.21 0.202s/step
+15:39:40 step 15700 loss 0.6091 scale 48.23 0.202s/step
+15:40:00 step 15800 loss 0.5996 scale 48.49 0.202s/step
+15:40:20 step 15900 loss 0.6005 scale 48.65 0.202s/step
+15:40:40 step 16000 loss 0.5945 scale 48.82 0.202s/step
+15:40:46 EVAL {"step": 16000, "hours": 0.899, "val_c25": {"n": 3916, "top1": 0.8651685393258427, "mrr": 0.9225053550082425, "mean_cands": 19.510214504596526}, "val_all": {"n": 3916, "top1": 0.7911133810010215, "mrr": 0.8743988085727962, "mean_cands": 72.83120531154239}}
+15:41:07 step 16100 loss 0.5892 scale 48.90 0.202s/step
+15:41:28 step 16200 loss 0.5979 scale 49.00 0.202s/step
+15:41:48 step 16300 loss 0.5907 scale 49.07 0.202s/step
+15:42:07 step 16400 loss 0.5899 scale 49.10 0.202s/step
+15:42:27 step 16500 loss 0.5930 scale 49.27 0.202s/step
+15:42:46 step 16600 loss 0.5765 scale 49.49 0.202s/step
+15:43:06 step 16700 loss 0.5858 scale 49.56 0.202s/step
+[modal-client] 2026-12-06T15:43:19+0000 Received a cancellation signal while processing input ('in-01M95X4AFPFWHZJ87RZRFKHE8C:1796568394231-0',)
+[modal-client] 2026-12-06T15:43:20+0000 Successfully canceled input ('in-01M95X4AFPFWHZJ87RZRFKHE8C:1796568394231-0',)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ ~/Study/Comps/Enveda/Enveda/src/scorer/modal_app.py:59 in   │
+│ train                                                                        │
+│                                                                              │
+│   58 def train(name: str, extra: str = ''):                                  │
+│ ❱ 59 │   print('exit code', train_job.remote(name, extra))                   │
+│   60                                                                         │
+│                                                                              │
+│ /opt/anaconda3/envs/llms/lib/python3.11/site-packages/modal/_object.py:304   │
+│ in wrapped                                                                   │
+│                                                                              │
+│   303 │   │   await self.hydrate()                                           │
+│ ❱ 304 │   │   return await method(self, *args, **kwargs)                     │
+│   305                                                                        │
+│                                                                              │
+│ /opt/anaconda3/envs/llms/lib/python3.11/site-packages/modal/_functions.py:17 │
+│ 11 in remote                                                                 │
+│                                                                              │
+│   1710 │   │                                                                 │
+│ ❱ 1711 │   │   return await self._call_function(args, kwargs)                │
+│   1712                                                                       │
+│                                                                              │
+│ /opt/anaconda3/envs/llms/lib/python3.11/site-packages/modal/_functions.py:16 │
+│ 55 in _call_function                                                         │
+│                                                                              │
+│   1654 │   │                                                                 │
+│ ❱ 1655 │   │   return await invocation.run_function()                        │
+│   1656                                                                       │
+│                                                                              │
+│ /opt/anaconda3/envs/llms/lib/python3.11/site-packages/modal/_functions.py:48 │
+│ 4 in run_function                                                            │
+│                                                                              │
+│    483 │   │   │   │   if await_response.output.result.status in TERMINAL_ST │
+│ ❱  484 │   │   │   │   │   return await _process_result(                     │
+│    485 │   │   │   │   │   │   await_response.output.result, await_response. │
+│                                                                              │
+│ /opt/anaconda3/envs/llms/lib/python3.11/site-packages/modal/_utils/function_ │
+│ utils.py:520 in _process_result                                              │
+│                                                                              │
+│   519 │   │                                                                  │
+│ ❱ 520 │   │   raise RemoteError(result.exception)                            │
+│   521                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+RemoteError: Function call was cancelled by user or a failure.

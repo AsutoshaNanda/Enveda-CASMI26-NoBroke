@@ -1,0 +1,31 @@
+2026-12-06T16:33:31Z eval-only full2c (steps 0, tta 8)
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/theehidddenone/main/ap-kQenX60c6X5tgY1fenZw42
+✓ Created objects.
+├── 🔨 Created mount 
+│   ~/Study/Comps/Enveda/Enveda/src/scorer/modal_app.py
+├── 🔨 Created mount ~/Study/Comps/Enveda/Enveda/src/scorer
+├── 🔨 Created function fpnet_job.
+└── 🔨 Created function train_job.
+╭─ Modal Warning ──────────────────────────────────────────────────────────────╮
+│ Version 1.1.3 of `modal` is deprecated. Starting January 01, 2027, it can no │
+│ longer be used to start new apps, such as with `modal run` or `modal serve`, │
+│ and on January 31, 2027 it will be retired. Please upgrade to the latest     │
+│ version using `uv pip install --upgrade modal`.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+16:33:46 spectra 2448403 structures 710706 device cuda
+16:33:46 val groups 3916
+16:33:46 test groups 3894
+16:33:46 hval groups 947
+16:33:46 htest groups 970
+16:33:46 train spectra 2376712 with >= 1 isomer negative 2187059 median negatives 35.0
+16:33:49 trainable params 38077441 dreams trainable 26225664
+/root/scorer/train.py:327: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(os.path.join(a.out, 'best.pt'), map_location=dev)
+16:36:24 FINAL {"val_c25": {"n": 3916, "top1": 0.849591419816139, "mrr": 0.9126245049579145, "mean_cands": 19.510214504596526}, "val_c25_tta": {"n": 3916, "top1": 0.8444841675178754, "mrr": 0.910331799235167, "mean_cands": 19.510214504596526}, "val_call": {"n": 3916, "top1": 0.7653217568947907, "mrr": 0.8567536007479861, "mean_cands": 72.83120531154239}, "val_call_tta": {"n": 3916, "top1": 0.7579162410623085, "mrr": 0.8531412478415173, "mean_cands": 72.83120531154239}, "test_c25": {"n": 3894, "top1": 0.8384694401643554, "mrr": 0.9053116217951258, "mean_cands": 19.56805341551104}, "test_c25_tta": {"n": 3894, "top1": 0.8394966615305598, "mrr": 0.9060331672030666, "mean_cands": 19.56805341551104}, "test_call": {"n": 3894, "top1": 0.7506420133538778, "mrr": 0.8474342131592191, "mean_cands": 73.57139188495121}, "test_call_tta": {"n": 3894, "top1": 0.7521828454031844, "mrr": 0.8486420338301451, "mean_cands": 73.57139188495121}, "hval_c25": {"n": 947, "top1": 0.48996832101372756, "mrr": 0.6599328567305244, "mean_cands": 12.974656810982049}, "hval_c25_tta": {"n": 947, "top1": 0.48468848996832103, "mrr": 0.6560360524905312, "mean_cands": 12.974656810982049}, "hval_call": {"n": 947, "top1": 0.4530095036958817, "mrr": 0.6192007993341536, "mean_cands": 27.898627243928193}, "hval_call_tta": {"n": 947, "top1": 0.44667370644139387, "mrr": 0.6156517873667909, "mean_cands": 27.898627243928193}, "htest_c25": {"n": 970, "top1": 0.465979381443299, "mrr": 0.6472222384058266, "mean_cands": 12.91958762886598}, "htest_c25_tta": {"n": 970, "top1": 0.4536082474226804, "mrr": 0.639863919883166, "mean_cands": 12.91958762886598}, "htest_call": {"n": 970, "top1": 0.42577319587628865, "mrr": 0.6058017010342022, "mean_cands": 25.515463917525775}, "htest_call_tta": {"n": 970, "top1": 0.4134020618556701, "mrr": 0.5987797057661507, "mean_cands": 25.515463917525775}}
+exit code 0
+✓ App completed. View run at 
+https://modal.com/apps/theehidddenone/main/ap-kQenX60c6X5tgY1fenZw42

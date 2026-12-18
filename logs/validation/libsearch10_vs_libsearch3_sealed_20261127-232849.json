@@ -1,0 +1,84 @@
+{
+ "method": "libsearch10",
+ "base": "libsearch3",
+ "tier": "sealed",
+ "suites": [
+  {
+   "suite": "sealed0",
+   "molecules": 400,
+   "private_mean": 0.119551282051282,
+   "private_sd": 0.007117435966472908,
+   "private_min": 0.09955128205128204,
+   "private_max": 0.13455128205128206,
+   "public_mean": 0.1505897435897436,
+   "public_sd": 0.02352865704503004,
+   "class1": 0.7475071225071225,
+   "class2": 0.0,
+   "class3": 0.0
+  },
+  {
+   "suite": "sealed1",
+   "molecules": 400,
+   "private_mean": 0.1271346153846154,
+   "private_sd": 0.006656516395706978,
+   "private_min": 0.10850961538461538,
+   "private_max": 0.1360096153846154,
+   "public_mean": 0.1641153846153846,
+   "public_sd": 0.02821312149034935,
+   "class1": 0.8000565610859729,
+   "class2": 0.0,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.18150055676312238,
+  "more_class1_45_25_30": 0.30566592758698885,
+  "more_class3_15_20_65": 0.09394926778647708,
+  "equal_33_33_33": 0.21921495816844647
+ },
+ "compare": [
+  {
+   "suite": "sealed0",
+   "private_gain": -0.0026590909090909096,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.0033863636363636344,
+   "public_min": -0.005454545454545476,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 2
+  },
+  {
+   "suite": "sealed1",
+   "private_gain": 0.010000000000000004,
+   "wins": 20,
+   "losses": 0,
+   "public_gain": 0.014000000000000002,
+   "public_min": 0.004999999999999977,
+   "public_max": 0.01999999999999999,
+   "molecules_up": 3,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "wins on 50% of private boards (needs 75%)",
+   "P(gain > 0) is 84% by structure resampling (needs 90%)"
+  ],
+  "warnings": [],
+  "private_gain_mean": 0.0036704545454545475,
+  "board_win_share": 0.5,
+  "boards": 40,
+  "bootstrap": {
+   "gain": 0.00622554628556129,
+   "ci90": [
+    -0.0021703624979658616,
+    0.016001425811669787
+   ],
+   "p_positive": 0.838,
+   "noise_sd": 0.005547793170141656,
+   "structures": 400
+  }
+ }
+}

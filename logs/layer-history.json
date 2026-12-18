@@ -1,0 +1,45 @@
+{
+ "method": "p509",
+ "suite": "clean0",
+ "molecules": 233,
+ "stages": [
+  {
+   "stage": "submission_reference.csv",
+   "board": 0.465,
+   "practice": 0.362,
+   "molecules": 233
+  },
+  {
+   "stage": "submission_public0466.csv",
+   "board": 0.466,
+   "practice": 0.3651,
+   "molecules": 233
+  },
+  {
+   "stage": "submission_pre_aprior.csv",
+   "board": 0.495,
+   "practice": 0.3851,
+   "molecules": 233
+  },
+  {
+   "stage": "submission_pre_e180x.csv",
+   "board": 0.5,
+   "practice": 0.3677,
+   "molecules": 233
+  },
+  {
+   "stage": "submission_pre_npx.csv",
+   "board": 0.501,
+   "practice": 0.3852,
+   "molecules": 233
+  },
+  {
+   "stage": "submission.csv",
+   "board": 0.509,
+   "practice": 0.4595,
+   "molecules": 233
+  }
+ ],
+ "spearman": 0.943,
+ "rule": "spearman >= 0.8 over at least 5 stages, and the last stage above the first"
+}

@@ -1,0 +1,43 @@
+2026-12-06T11:47:49Z start fpnet smoke2
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/theehidddenone/main/ap-93OWMm6aywJPL2enGnEvsL
+✓ Created objects.
+├── 🔨 Created mount 
+│   ~/Study/Comps/Enveda/Enveda/src/scorer/modal_app.py
+├── 🔨 Created mount ~/Study/Comps/Enveda/Enveda/src/scorer
+├── 🔨 Created function train_job.
+└── 🔨 Created function fpnet_job.
+╭─ Modal Warning ──────────────────────────────────────────────────────────────╮
+│ Version 1.1.3 of `modal` is deprecated. Starting January 01, 2027, it can no │
+│ longer be used to start new apps, such as with `modal run` or `modal serve`, │
+│ and on January 31, 2027 it will be retired. Please upgrade to the latest     │
+│ version using `uv pip install --upgrade modal`.                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+/root/scorer/fpnet_eval.py:27: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  PFP = torch.as_tensor(np.load(a.pool_fp, mmap_mode='r')[:], device=dev)
+{
+ "val_c25": {
+  "n": 3916,
+  "top1": 0.8314606741573034,
+  "mrr": 0.9027772077575731
+ },
+ "val_call": {
+  "n": 3916,
+  "top1": 0.7425944841675178,
+  "mrr": 0.8464903691240118
+ },
+ "test_c25": {
+  "n": 3894,
+  "top1": 0.8317925012840267,
+  "mrr": 0.9014721782862912
+ },
+ "test_call": {
+  "n": 3894,
+  "top1": 0.7378017462763226,
+  "mrr": 0.8417779134252292
+ }
+}
+exit code 0
+✓ App completed. View run at 
+https://modal.com/apps/theehidddenone/main/ap-93OWMm6aywJPL2enGnEvsL

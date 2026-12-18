@@ -1,0 +1,17 @@
+{
+ "id": "itsasup/casmi-e180-extract",
+ "title": "casmi-e180-extract",
+ "code_file": "extract.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "competition_sources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "kernel_sources": [],
+ "model_sources": []
+}

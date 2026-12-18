@@ -1,0 +1,18 @@
+rows 2,539,608  read in 1 s
+unique structures 277,566
+  20,000 / 277,566  10 s
+  40,000 / 277,566  13 s
+  60,000 / 277,566  17 s
+  80,000 / 277,566  21 s
+  100,000 / 277,566  26 s
+  120,000 / 277,566  29 s
+  140,000 / 277,566  33 s
+  160,000 / 277,566  38 s
+  180,000 / 277,566  42 s
+  200,000 / 277,566  75 s
+  220,000 / 277,566  109 s
+  240,000 / 277,566  181 s
+  260,000 / 277,566  181 s
+failed 0  key differs from the given inchikey14: 4,467
+unique metric keys 274,195  unique given inchikey14 275,810
+saved ~/Study/Comps/Enveda/Enveda/data/work/metric_keys.parquet  total 197 s

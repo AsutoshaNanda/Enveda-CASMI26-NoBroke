@@ -1,0 +1,62 @@
+{
+ "method": "p509",
+ "base": "libsearch10",
+ "tier": "slow",
+ "suites": [
+  {
+   "suite": "slow0",
+   "molecules": 400,
+   "private_mean": 0.25850735930735935,
+   "private_sd": 0.02796806362642999,
+   "private_min": 0.21975757575757573,
+   "private_max": 0.3121212121212121,
+   "public_mean": 0.2323980952380952,
+   "public_sd": 0.03299133392414986,
+   "class1": 0.8995894909688014,
+   "class2": 0.0,
+   "class3": 0.0
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.20340345956054226,
+  "more_class1_45_25_30": 0.3425527075496457,
+  "more_class3_15_20_65": 0.10528676292651448,
+  "equal_33_33_33": 0.24566911349520038
+ },
+ "compare": [
+  {
+   "suite": "slow0",
+   "private_gain": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "public_gain": 0.0,
+   "public_min": 0.0,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain +0.0000 is not above 0",
+   "P(gain > 0) is 0% by structure resampling (needs 90%)"
+  ],
+  "warnings": [
+   "wins on only 0% of private boards (warning below 60%)"
+  ],
+  "private_gain_mean": 0.0,
+  "board_win_share": 0.0,
+  "boards": 20,
+  "bootstrap": {
+   "gain": 0.0,
+   "ci90": [
+    0.0,
+    0.0
+   ],
+   "p_positive": 0.0,
+   "noise_sd": 0.0,
+   "structures": 400
+  }
+ }
+}

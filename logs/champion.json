@@ -1,0 +1,30 @@
+{
+ "method": "p512icegl_q12b",
+ "expected_score": 0.6399861059279163,
+ "history": [
+  {
+   "method": "libsearch10",
+   "since": "2026-11-27T22:40",
+   "expected_score": 0.24824116165534438,
+   "report": "logs/validation/weakness_libsearch10_20261127-224028.md"
+  },
+  {
+   "method": "libsearch10",
+   "since": "2026-11-27T23:31",
+   "expected_score": 0.24877647575616949,
+   "report": "logs/validation/weakness_libsearch10_20261127-233126.md"
+  },
+  {
+   "method": "p512icegl",
+   "since": "2026-12-01T14:21",
+   "expected_score": 0.47226551044400084,
+   "report": "logs/validation/weakness_p512icegl_20261201-142100.md"
+  },
+  {
+   "method": "p512icegl_q12b",
+   "since": "2026-12-02T20:17",
+   "expected_score": 0.6399861059279163,
+   "report": "logs/validation/weakness_p512icegl_q12b_20261202-201707.md"
+  }
+ ]
+}

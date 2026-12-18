@@ -1,0 +1,26 @@
+timsTOF single-energy rows with a test adduct: 608,438; after removal of held-out: 605,452
+{
+ "spectra": 135754,
+ "structures": 40000,
+ "empty_after_peak_filter": 0,
+ "held_out_overlap": 0,
+ "split_spectra": {
+  "train": 121953,
+  "val": 6982,
+  "test": 6819
+ },
+ "adducts": {
+  "[M+H]+": 96255,
+  "[M-H]-": 31831,
+  "[M+CHO2]-": 3783,
+  "[M+Na]+": 2624,
+  "[M+NH4]+": 720,
+  "[M+Cl]-": 365,
+  "[M+K]+": 176
+ },
+ "collision_energies": {
+  "['40']": 54330,
+  "['60']": 51005,
+  "['20']": 30419
+ }
+}

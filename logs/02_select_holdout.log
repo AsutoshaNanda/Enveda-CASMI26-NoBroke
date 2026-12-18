@@ -1,0 +1,33 @@
+reading NP model ...
+model in
+metric keys: 274,195
+pool sizes: A 250  B 179,723  C 16,396
+split   group        
+dev     A_np_examples    170
+        B_enveda180      500
+        C_other_np       500
+sealed  A_np_examples     80
+        B_enveda180      160
+        C_other_np       160
+held-out structures: 1,570
+                 n  mass_median  np_median   rows
+group                                            
+A_np_examples  250       354.19       1.42  57273
+B_enveda180    660       327.11        NaN   4253
+C_other_np     660       460.21       1.79  16124
+training rows removed: 77,650 of 2,539,608 (3.06%)
+rows removed by library:
+ingest_lib
+riken                 33225
+gnps                  13008
+massbank               7596
+mona                   6888
+pluskal_ms2            6825
+enveda-180             4176
+msdial                 3290
+spectraverse           1206
+enveda-np-examples     1184
+drug_plus               167
+masaryk                  85
+A in A-group with mass out of range: 5
+saved ~/Study/Comps/Enveda/Enveda/data/work/holdout_keys.csv

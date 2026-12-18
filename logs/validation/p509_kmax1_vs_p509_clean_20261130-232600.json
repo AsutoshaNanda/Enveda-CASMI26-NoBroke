@@ -1,0 +1,59 @@
+{
+ "method": "p509_kmax1",
+ "base": "p509",
+ "tier": "clean",
+ "suites": [
+  {
+   "suite": "clean0",
+   "molecules": 233,
+   "private_mean": 0.4642230278337231,
+   "private_sd": 0.01894814917959395,
+   "private_min": 0.4270076857189157,
+   "private_max": 0.4971652352401016,
+   "public_mean": 0.4546634530175706,
+   "public_sd": 0.036748612908584284,
+   "class1": NaN,
+   "class2": 0.460629066296827,
+   "class3": NaN
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": NaN,
+  "more_class1_45_25_30": NaN,
+  "more_class3_15_20_65": NaN,
+  "equal_33_33_33": NaN
+ },
+ "compare": [
+  {
+   "suite": "clean0",
+   "private_gain": 0.0007142857142857034,
+   "wins": 16,
+   "losses": 0,
+   "public_gain": 0.0013464285714285679,
+   "public_min": 0.0,
+   "public_max": 0.006000000000000005,
+   "molecules_up": 2,
+   "molecules_down": 0
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "P(gain > 0) is 87% by structure resampling (needs 90%)"
+  ],
+  "warnings": [],
+  "private_gain_mean": 0.0007142857142857034,
+  "board_win_share": 0.8,
+  "boards": 20,
+  "bootstrap": {
+   "gain": 0.0011112814224402208,
+   "ci90": [
+    0.0,
+    0.0032572041692213367
+   ],
+   "p_positive": 0.8735,
+   "noise_sd": 0.001075940317018761,
+   "structures": 233
+  }
+ }
+}

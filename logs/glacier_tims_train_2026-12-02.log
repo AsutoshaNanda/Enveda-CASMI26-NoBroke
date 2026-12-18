@@ -1,0 +1,87 @@
+2.11.0+cu130 True Tesla T4
+/tmp/ms-pred/src/ms_pred/common/chem_utils.py:742: SyntaxWarning: invalid escape sequence '\.'
+  colli_eng = re.findall('collision +([0-9]+\.?[0-9]*|nan).*', filename)
+/tmp/ms-pred/src/ms_pred/common/chem_utils.py:749: SyntaxWarning: invalid escape sequence '\.'
+  colli_eng = re.findall('([0-9]+\.?[0-9]*|nan).*', filename)
+Seed set to 42
+INFO:root:121871 of 121953 entries have 121871 trees.
+INFO:root:6981 of 6982 entries have 6981 trees.
+INFO:root:6817 of 6819 entries have 6817 trees.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+/usr/local/lib/python3.13/dist-packages/pytorch_lightning/utilities/_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+/usr/local/lib/python3.13/dist-packages/pytorch_lightning/callbacks/model_checkpoint.py:881: Checkpoint directory /kaggle/working/m0 exists and is not empty.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+┏━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃    ┃ Name             ┃ Type                        ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0  │ root_module      │ GraphormerGraphEncoder      │  4.0 M │ train │     0 │
+│ 1  │ embedder         │ FourierFeaturizerAbsoluteS… │  2.0 K │ train │     0 │
+│ 2  │ formula_mapper   │ Linear                      │  102 K │ train │     0 │
+│ 3  │ token_mapper     │ Linear                      │  141 K │ train │     0 │
+│ 4  │ fragment_decoder │ SlotDecoder                 │  4.3 M │ train │     0 │
+│ 5  │ frag_card_mapper │ Linear                      │  1.0 K │ train │     0 │
+│ 6  │ inten_decoder    │ TransformerDecoder          │  4.2 M │ train │     0 │
+│ 7  │ inten_encoder    │ TransformerEncoder          │  2.4 M │ train │     0 │
+│ 8  │ inten_activation │ Sigmoid                     │      0 │ train │     0 │
+│ 9  │ output_map       │ Linear                      │  6.7 K │ train │     0 │
+│ 10 │ cos_fn           │ CosineSimilarity            │      0 │ train │     0 │
+│    │ other params     │ n/a                         │    420 │ n/a   │   n/a │
+└────┴──────────────────┴─────────────────────────────┴────────┴───────┴───────┘
+Trainable params: 15.1 M                                                        
+Non-trainable params: 2.5 K                                                     
+Total params: 15.1 M                                                            
+Total estimated model params size (MB): 60.433                                  
+Modules in train mode: 242                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+Time limit reached. Elapsed time is 5:00:00. Signaling Trainer to stop.
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0,1]
+{
+ "rows": {
+  "labels": 135754,
+  "train": 121953,
+  "val": 6982,
+  "test": 6819,
+  "magma_entries": 135669,
+  "train_ds": 121871,
+  "val_ds": 6981,
+  "test_ds": 6817
+ },
+ "ckpt_feats": {
+  "node_feats": 88,
+  "edge_feats": 28,
+  "data_node_feats": 88,
+  "data_edge_feats": 28
+ },
+ "load": {
+  "missing": [],
+  "unexpected": [],
+  "hp_dropped": []
+ },
+ "val_before": {
+  "val_loss": 0.5282546281814575
+ },
+ "test_before": {
+  "val_loss": 0.5329656004905701
+ },
+ "fit_sec": 18073.9,
+ "steps": 51336,
+ "sec_per_step": 0.352,
+ "gpu_max_mem_gb": 2.3,
+ "gpu": "Tesla T4",
+ "best_ckpt": "/kaggle/working/m0/best.ckpt",
+ "val_after": {
+  "val_loss": 0.2871592044830322
+ },
+ "test_after": {
+  "val_loss": 0.3023797869682312
+ },
+ "total_sec": 18354.0
+}

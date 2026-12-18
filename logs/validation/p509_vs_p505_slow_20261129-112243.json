@@ -1,0 +1,65 @@
+{
+ "method": "p509",
+ "base": "p505",
+ "tier": "slow",
+ "suites": [
+  {
+   "suite": "slow0",
+   "molecules": 46,
+   "private_mean": 0.8998796451754044,
+   "private_sd": 0.03836549605328682,
+   "private_min": 0.8032575757575756,
+   "private_max": 0.9529431607353684,
+   "public_mean": 0.90161891970446,
+   "public_sd": 0.05224188656189388,
+   "class1": 0.8885798983625071,
+   "class2": NaN,
+   "class3": NaN
+  }
+ ],
+ "class_mix": {
+  "guess_28_20_52": 0.8885798983625072,
+  "more_class1_45_25_30": 0.8885798983625071,
+  "more_class3_15_20_65": 0.8885798983625071,
+  "equal_33_33_33": 0.888579898362507
+ },
+ "compare": [
+  {
+   "suite": "slow0",
+   "private_gain": -0.024594016392622514,
+   "wins": 0,
+   "losses": 20,
+   "public_gain": -0.015442657623505152,
+   "public_min": -0.05816498316498331,
+   "public_max": 0.0,
+   "molecules_up": 0,
+   "molecules_down": 3
+  }
+ ],
+ "decision": {
+  "accept": false,
+  "reasons": [
+   "mean private gain -0.0246 is not above 0",
+   "P(gain > 0) is 0% by structure resampling (needs 90%)",
+   "class 1 loses -0.0258"
+  ],
+  "warnings": [
+   "wins on only 0% of private boards (warning below 60%)",
+   "slice 'class 1 (library match possible)' (46 molecules) loses -0.0257",
+   "slice 'group A (timsTOF natural products)' (46 molecules) loses -0.0257"
+  ],
+  "private_gain_mean": -0.024594016392622514,
+  "board_win_share": 0.0,
+  "boards": 20,
+  "bootstrap": {
+   "gain": -0.02575757575757576,
+   "ci90": [
+    -0.06455862977602109,
+    -0.0007246376811594201
+   ],
+   "p_positive": 0.0,
+   "noise_sd": 0.02016248574115372,
+   "structures": 46
+  }
+ }
+}

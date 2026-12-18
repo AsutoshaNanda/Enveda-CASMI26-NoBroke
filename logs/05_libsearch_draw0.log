@@ -1,0 +1,4 @@
+library rows 2,484,740  (1 s)
+query-candidate pairs 725,439  library rows to read 264,701
+cosines done (16 s)
+saved ~/Study/Comps/Enveda/Enveda/data/work/practice/draw0/sub_libsearch.csv  total 17 s
